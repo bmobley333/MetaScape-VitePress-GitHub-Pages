@@ -89059,6 +89059,23 @@
       "armor": "None"
     },
     {
+      "id": 151,
+      "name": "Cinderwing Lava Wasp",
+      "nish": "🚩19",
+      "mr": "👣16",
+      "atk_dmg_ftg": "⚔️17 / 8",
+      "dod_ar": "🧥18 / 1",
+      "vit": "❤️12",
+      "attributes": "✨12 / 💪15 / 👁️12 / 🏃18 / 🫀16",
+      "abilities": "Natural Flight, Move-Atk-Move, Cinder Venom (🫀^15 or Burning)",
+      "created_at": "2026-11-30T21:22:53.75063+00:00",
+      "genres": [
+        "SciFi"
+      ],
+      "weapons": "Cinder Stinger",
+      "armor": "Chitinous Exoskeleton"
+    },
+    {
       "id": 14,
       "name": "Claw Enforcer",
       "nish": "🚩7",
@@ -89414,6 +89431,23 @@
       ],
       "weapons": "Stomp, Spears, Blasters",
       "armor": "Flak Armor"
+    },
+    {
+      "id": 153,
+      "name": "Garrison Mess Cook",
+      "nish": "🚩14",
+      "mr": "👣10",
+      "atk_dmg_ftg": "⚔️16 / 11",
+      "dod_ar": "🧥16 / 1",
+      "vit": "❤️16",
+      "attributes": "✨10 / 💪16 / 👁️11 / 🏃14 / 🫀14",
+      "abilities": "Scalding Splash (1-Enc: 🏃^15 or Blinded)",
+      "created_at": "2026-11-30T21:22:54.102535+00:00",
+      "genres": [
+        "SciFi"
+      ],
+      "weapons": "Plasma Cleaver, Boiling Ladle",
+      "armor": "Heavy Kitchen Apron"
     },
     {
       "id": 33,
@@ -89963,6 +89997,176 @@
       "armor": "Flak Armor, Tech Armor, Force Fields"
     },
     {
+      "id": 152,
+      "name": "Imperial Thermal Trooper",
+      "nish": "🚩12",
+      "mr": "👣12",
+      "atk_dmg_ftg": "⚔️15 / 12",
+      "dod_ar": "🧥13 / 2",
+      "vit": "❤️20",
+      "attributes": "✨9 / 💪18 / 👁️10 / 🏃12 / 🫀16",
+      "abilities": "Volley Fire, Thermal Visor (Ignores ash/smoke penalties)",
+      "created_at": "2026-11-30T21:22:53.854268+00:00",
+      "genres": [
+        "SciFi"
+      ],
+      "weapons": "Blaster Rifle, Vibro-Bayonet",
+      "armor": "Thermal Trooper Armor"
+    },
+    {
+      "id": 157,
+      "name": "Inferno Blaster",
+      "nish": "🚩15",
+      "mr": "👣10",
+      "atk_dmg_ftg": "⚔️16 / 14",
+      "dod_ar": "🧥15 / 3",
+      "vit": "❤️18",
+      "attributes": "✨9 / 💪17 / 👁️10 / 🏃17 / 🫀16",
+      "abilities": "Point-Blank Blast (+4 Dmg within 2sq; half Dmg beyond 4sq), Knockback Slug (💪^16 or Prone)",
+      "created_at": "2026-11-30T21:22:54.720583+00:00",
+      "genres": [
+        "SciFi"
+      ],
+      "weapons": "Scatter-Blaster Shotgun",
+      "armor": "Inferno Breacher Plate"
+    },
+    {
+      "id": 158,
+      "name": "Inferno Bulldozer",
+      "nish": "🚩14",
+      "mr": "👣10",
+      "atk_dmg_ftg": "⚔️15 / 14",
+      "dod_ar": "🧥13 / 4",
+      "vit": "❤️22",
+      "attributes": "✨11 / 💪20 / 👁️12 / 🏃14 / 🫀19",
+      "abilities": "Overcharge Salvo (1-Enc, AM: 2x Dmg), Covering Fire (💪^16 or 2L20 Disadv on attacks vs Inferno allies)",
+      "created_at": "2026-11-30T21:22:54.871355+00:00",
+      "genres": [
+        "SciFi"
+      ],
+      "weapons": "Oversized Rotary Blaster Cannon",
+      "armor": "Heavy Siege Plate"
+    },
+    {
+      "id": 159,
+      "name": "Inferno Deadeye",
+      "nish": "🚩16",
+      "mr": "👣11",
+      "atk_dmg_ftg": "⚔️19 / 11",
+      "dod_ar": "🧥15 / 1",
+      "vit": "❤️15",
+      "attributes": "✨12 / 💪14 / 👁️16 / 🏃19 / 🫀12",
+      "abilities": "Active Camo Stealth, Deadeye Ambush (1-Enc from stealth: 2x Dmg), Precision Aim (+3 Dmg)",
+      "created_at": "2026-11-30T21:22:55.028371+00:00",
+      "genres": [
+        "SciFi"
+      ],
+      "weapons": "Long-Barrel Phase Sniper",
+      "armor": "Chameleon Cloak"
+    },
+    {
+      "id": 160,
+      "name": "Inferno Pyro",
+      "nish": "🚩15",
+      "mr": "👣10",
+      "atk_dmg_ftg": "⚔️16 / 9",
+      "dod_ar": "🧥15 / 1",
+      "vit": "❤️16",
+      "attributes": "✨16 / 💪14 / 👁️12 / 🏃17 / 🫀15",
+      "abilities": "Cryo Cone (2-Enc: 🫀^16 or Slowed -2 MR; +2 Dmg vs unsealed targets)",
+      "created_at": "2026-11-30T21:22:55.140942+00:00",
+      "genres": [
+        "SciFi"
+      ],
+      "weapons": "Sub-Zero Cryo Cannon",
+      "armor": "Insulated Hazard Suit"
+    },
+    {
+      "id": 161,
+      "name": "Inferno Signaler",
+      "nish": "🚩15",
+      "mr": "👣10",
+      "atk_dmg_ftg": "⚔️13 / 9",
+      "dod_ar": "🧥15 / 2",
+      "vit": "❤️16",
+      "attributes": "✨18 / 💪12 / 👁️19 / 🏃13 / 🫀13",
+      "abilities": "Psy-Feedback Scream (1-Enc AoE: 👁️^17 or Stunned), Comm Jammer, Mind Override (👁️^17 or Confused)",
+      "created_at": "2026-11-30T21:22:55.266492+00:00",
+      "genres": [
+        "SciFi"
+      ],
+      "weapons": "Neural Disruptor, Comms Array",
+      "armor": "Relay Rig Armor"
+    },
+    {
+      "id": 162,
+      "name": "Inferno Slasher",
+      "nish": "🚩20",
+      "mr": "👣14",
+      "atk_dmg_ftg": "⚔️17 / 9",
+      "dod_ar": "🧥17 / 1",
+      "vit": "❤️24",
+      "attributes": "✨12 / 💪16 / 👁️12 / 🏃21 / 🫀13",
+      "abilities": "Dual Strike (Mult Atk), Blitz Skirmisher (Move-Atk-Move)",
+      "created_at": "2026-11-30T21:22:55.576115+00:00",
+      "genres": [
+        "SciFi"
+      ],
+      "weapons": "Twin Vibro-Sabers",
+      "armor": "Skirmisher Mesh"
+    },
+    {
+      "id": 164,
+      "name": "Inferno Slayer",
+      "nish": "🚩15",
+      "mr": "👣7",
+      "atk_dmg_ftg": "⚔️18 / 12",
+      "dod_ar": "🧥11 / 4",
+      "vit": "❤️20",
+      "attributes": "✨11 / 💪18 / 👁️12 / 🏃15 / 🫀14",
+      "abilities": "Armor Sunder (💪^16 or -1 AR), Tangler Pod (2-Enc: 🏃^16 or Restrained)",
+      "created_at": "2026-11-30T21:22:55.818917+00:00",
+      "genres": [
+        "SciFi"
+      ],
+      "weapons": "Hydraulic Breacher & Tangler Pod",
+      "armor": "Exo-Frame Plate"
+    },
+    {
+      "id": 163,
+      "name": "Inferno Twins",
+      "nish": "🚩20",
+      "mr": "👣11",
+      "atk_dmg_ftg": "⚔️17 / 9",
+      "dod_ar": "🧥16 / 2",
+      "vit": "❤️16",
+      "attributes": "✨12 / 💪16 / 👁️20 / 🏃16 / 🫀13",
+      "abilities": "Shared Neural Sight (Can target any foe in line-of-sight of either Twin ignoring cover)",
+      "created_at": "2026-11-30T21:22:55.70702+00:00",
+      "genres": [
+        "SciFi"
+      ],
+      "weapons": "Synchronized Marksman Rifle",
+      "armor": "Linked Recon Plate"
+    },
+    {
+      "id": 156,
+      "name": "Inferno Veteran",
+      "nish": "🚩15",
+      "mr": "👣11",
+      "atk_dmg_ftg": "⚔️16 / 10",
+      "dod_ar": "🧥15 / 2",
+      "vit": "❤️20",
+      "attributes": "✨12 / 💪18 / 👁️13 / 🏃16 / 🫀15",
+      "abilities": "Squad Orders, Suppressing Spray (2-Enc, cone: 🏃^16 or Pinned)",
+      "created_at": "2026-11-30T21:22:54.553254+00:00",
+      "genres": [
+        "SciFi"
+      ],
+      "weapons": "Heavy Blaster Carbine",
+      "armor": "Inferno Tactical Plate"
+    },
+    {
       "id": 62,
       "name": "Khrakthun",
       "nish": "🚩13",
@@ -90056,6 +90260,23 @@
       ],
       "weapons": "Bite, Melee Weapons, Small Ranged Weapons (rarely)",
       "armor": "None"
+    },
+    {
+      "id": 150,
+      "name": "Magma Carapace Bug",
+      "nish": "🚩15",
+      "mr": "👣14",
+      "atk_dmg_ftg": "⚔️16 / 10",
+      "dod_ar": "🧥15 / 2",
+      "vit": "❤️16",
+      "attributes": "✨9 / 💪16 / 👁️7 / 🏃16 / 🫀14",
+      "abilities": "Molten Shell (Melee attackers take d4 fire dmg), Magma Spit (1-Enc, 6sq line: 🏃^16 or 12 fire dmg), Immune (Fire)",
+      "created_at": "2026-11-30T21:22:53.606394+00:00",
+      "genres": [
+        "SciFi"
+      ],
+      "weapons": "Mandibles, Magma Spit",
+      "armor": "Molten Chitin"
     },
     {
       "id": 67,
@@ -90429,6 +90650,23 @@
       ],
       "weapons": "Slap (Poisonous), Pistols",
       "armor": "Light Suit Armor"
+    },
+    {
+      "id": 154,
+      "name": "Paralith Sensor Tech",
+      "nish": "🚩10",
+      "mr": "👣10",
+      "atk_dmg_ftg": "⚔️10 / 7",
+      "dod_ar": "🧥14 / 1",
+      "vit": "❤️14",
+      "attributes": "✨10 / 💪8 / 👁️22 / 🏃10 / 🫀10",
+      "abilities": "Master Sensor Operator, Cowers When Cornered, Contact Toxin (🫀^13 or Stunned)",
+      "created_at": "2026-11-30T21:22:54.272924+00:00",
+      "genres": [
+        "SciFi"
+      ],
+      "weapons": "Holdout Blaster Pistol",
+      "armor": "Light Duty Uniform"
     },
     {
       "id": 87,
@@ -91443,6 +91681,23 @@
       ],
       "weapons": "Punch, Bite, Swords, Disc Guns",
       "armor": "Any Armor"
+    },
+    {
+      "id": 155,
+      "name": "Warshade Sensor Inquisitor",
+      "nish": "🚩19",
+      "mr": "👣13",
+      "atk_dmg_ftg": "⚔️17 / 12",
+      "dod_ar": "🧥17 / 2",
+      "vit": "❤️26",
+      "attributes": "✨18 / 💪15 / 👁️19 / 🏃16 / 🫀18",
+      "abilities": "Psionics, Tactical Orders, Mind Spike (👁️^17 or Stunned), Telekinetic Throw (💪^17 or Knockback + Prone)",
+      "created_at": "2026-11-30T21:22:54.384981+00:00",
+      "genres": [
+        "SciFi"
+      ],
+      "weapons": "Psionic Lash, Disc Pistol",
+      "armor": "Inquisitor Carapace"
     },
     {
       "id": 142,

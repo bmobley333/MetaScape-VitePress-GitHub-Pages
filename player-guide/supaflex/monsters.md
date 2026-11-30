@@ -17,6 +17,7 @@ Master indexed monster bestiary.
 | **Bubblegum Golem** | 🚩13 | 👣8 | ⚔️18 / 12 | 🧥18 / 3 | ❤️14 | ✨16 / 💪20 / 👁️14 / 🏃12 / 🫀14 | Traps foes in gum |
 | **Chimera** | 🚩18 | 👣10 | ⚔️22 / 12 | 🧥20 / 3 | ❤️30 | ✨16 / 💪22 / 👁️14 / 🏃16 / 🫀30 | 3 attacks (lion, goat, dragon) |
 | **Chiropteran Tinkerer** | 🚩13 | 👣12 | ⚔️13 / 5 | 🧥15 / 0 | ❤️8 | ✨9 / 💪7 / 👁️11 / 🏃15 / 🫀5 | Flight, Echolocation |
+| **Cinderwing Lava Wasp** | 🚩19 | 👣16 | ⚔️17 / 8 | 🧥18 / 1 | ❤️12 | ✨12 / 💪15 / 👁️12 / 🏃18 / 🫀16 | Natural Flight, Move-Atk-Move, Cinder Venom (🫀^15 or Burning) |
 | **Claw Enforcer** | 🚩7 | 👣10 | ⚔️11 / 17 | 🧥10 / 3 | ❤️24 | ✨9 / 💪15 / 👁️9 / 🏃9 / 🫀24 | Mult Atk, Claws (Bleeding), Charge (MR * 2 + Atk), Thorns |
 | **Clawshatter** | 🚩10 | 👣6 | ⚔️20 / 13 | 🧥6 / 3 | ❤️20 | ✨12 / 💪11 / 👁️13 / 🏃9 / 🫀17 | Water Magic, Electrical Biocharge, Multiple Atk, Biocharge (AoE) |
 | **Cyberdrake** | 🚩7 | 👣8 | ⚔️7 / 6 | 🧥7 / 0 | ❤️12 | ✨12 / 💪10 / 👁️5 / 🏃10 / 🫀5 | Flight, Cybernetics, Inferno Magic (Plasma Blast, Fire Breath), Vision(IR/UV) |
@@ -36,6 +37,7 @@ Master indexed monster bestiary.
 | **Elemental of Water** | 🚩15 | 👣10 | ⚔️18 / 8 | 🧥16 / 2 | ❤️16 | ✨22 / 💪18 / 👁️14 / 🏃14 / 🫀16 | Engulf + drown |
 | **Furkin** | 🚩10 | 👣10 | ⚔️11 / 5 | 🧥10 / 0 | ❤️8 | ✨9 / 💪7 / 👁️6 / 🏃10 / 🫀5 | -- Skills: Grasping Tail |
 | **Gallantor** | 🚩10 | 👣10 | ⚔️10 / 11 | 🧥9 / 1 | ❤️18 | ✨9 / 💪11 / 👁️5 / 🏃10 / 🫀7 | Chest Mind (Can survive decapitation) |
+| **Garrison Mess Cook** | 🚩14 | 👣10 | ⚔️16 / 11 | 🧥16 / 1 | ❤️16 | ✨10 / 💪16 / 👁️11 / 🏃14 / 🫀14 | Scalding Splash (1-Enc: 🏃^15 or Blinded) |
 | **Ghoul** | 🚩13 | 👣10 | ⚔️16 / 8 | 🧥14 / 1 | ❤️10 | ✨12 / 💪14 / 👁️12 / 🏃12 / 🫀10 | Paralysis on hit |
 | **Giant Rat** | 🚩14 | 👣12 | ⚔️14 / 5 | 🧥12 / 0 | ❤️6 | ✨10 / 💪10 / 👁️12 / 🏃18 / 🫀6 | Swarm tactics |
 | **Giant, Fire** | 🚩16 | 👣8 | ⚔️22 / 19 | 🧥18 / 3 | ❤️30 | ✨14 / 💪24 / 👁️12 / 🏃12 / 🫀30 | Fire aura |
@@ -65,11 +67,22 @@ Master indexed monster bestiary.
 | **Horax** | 🚩5 | 👣6 | ⚔️5 / 7 | 🧥5 / 0 | ❤️13 | ✨12 / 💪7 / 👁️5 / 🏃7 / 🫀5 | BioTech Magic, Hive Telepathy, Bioelectric Shock, |
 | **Howlclaw** | 🚩12 | 👣12 | ⚔️13 / 6 | 🧥12 / 0 | ❤️12 | ✨9 / 💪12 / 👁️9 / 🏃15 / 🫀5 | Pack Atk |
 | **Human** | 🚩15 | 👣14 | ⚔️13 / 5 | 🧥13 / 0 | ❤️10 | ✨12 / 💪10 / 👁️11 / 🏃15 / 🫀5 | Varies |
+| **Imperial Thermal Trooper** | 🚩12 | 👣12 | ⚔️15 / 12 | 🧥13 / 2 | ❤️20 | ✨9 / 💪18 / 👁️10 / 🏃12 / 🫀16 | Volley Fire, Thermal Visor (Ignores ash/smoke penalties) |
+| **Inferno Blaster** | 🚩15 | 👣10 | ⚔️16 / 14 | 🧥15 / 3 | ❤️18 | ✨9 / 💪17 / 👁️10 / 🏃17 / 🫀16 | Point-Blank Blast (+4 Dmg within 2sq; half Dmg beyond 4sq), Knockback Slug (💪^16 or Prone) |
+| **Inferno Bulldozer** | 🚩14 | 👣10 | ⚔️15 / 14 | 🧥13 / 4 | ❤️22 | ✨11 / 💪20 / 👁️12 / 🏃14 / 🫀19 | Overcharge Salvo (1-Enc, AM: 2x Dmg), Covering Fire (💪^16 or 2L20 Disadv on attacks vs Inferno allies) |
+| **Inferno Deadeye** | 🚩16 | 👣11 | ⚔️19 / 11 | 🧥15 / 1 | ❤️15 | ✨12 / 💪14 / 👁️16 / 🏃19 / 🫀12 | Active Camo Stealth, Deadeye Ambush (1-Enc from stealth: 2x Dmg), Precision Aim (+3 Dmg) |
+| **Inferno Pyro** | 🚩15 | 👣10 | ⚔️16 / 9 | 🧥15 / 1 | ❤️16 | ✨16 / 💪14 / 👁️12 / 🏃17 / 🫀15 | Cryo Cone (2-Enc: 🫀^16 or Slowed -2 MR; +2 Dmg vs unsealed targets) |
+| **Inferno Signaler** | 🚩15 | 👣10 | ⚔️13 / 9 | 🧥15 / 2 | ❤️16 | ✨18 / 💪12 / 👁️19 / 🏃13 / 🫀13 | Psy-Feedback Scream (1-Enc AoE: 👁️^17 or Stunned), Comm Jammer, Mind Override (👁️^17 or Confused) |
+| **Inferno Slasher** | 🚩20 | 👣14 | ⚔️17 / 9 | 🧥17 / 1 | ❤️24 | ✨12 / 💪16 / 👁️12 / 🏃21 / 🫀13 | Dual Strike (Mult Atk), Blitz Skirmisher (Move-Atk-Move) |
+| **Inferno Slayer** | 🚩15 | 👣7 | ⚔️18 / 12 | 🧥11 / 4 | ❤️20 | ✨11 / 💪18 / 👁️12 / 🏃15 / 🫀14 | Armor Sunder (💪^16 or -1 AR), Tangler Pod (2-Enc: 🏃^16 or Restrained) |
+| **Inferno Twins** | 🚩20 | 👣11 | ⚔️17 / 9 | 🧥16 / 2 | ❤️16 | ✨12 / 💪16 / 👁️20 / 🏃16 / 🫀13 | Shared Neural Sight (Can target any foe in line-of-sight of either Twin ignoring cover) |
+| **Inferno Veteran** | 🚩15 | 👣11 | ⚔️16 / 10 | 🧥15 / 2 | ❤️20 | ✨12 / 💪18 / 👁️13 / 🏃16 / 🫀15 | Squad Orders, Suppressing Spray (2-Enc, cone: 🏃^16 or Pinned) |
 | **Khrakthun** | 🚩13 | 👣13 | ⚔️12 / 12 | 🧥13 / 1 | ❤️19 | ✨9 / 💪16 / 👁️10 / 🏃16 / 🫀9 | Multi Atk, Immune (Poison, Acid, Mind Control, Vacuum), Structural Dmg, Hive Telepathy |
 | **Kraken Spawn** | 🚩16 | 👣12 | ⚔️22 / 19 | 🧥18 / 3 | ❤️30 | ✨16 / 💪24 / 👁️14 / 🏃16 / 🫀30 | Tentacle grapple |
 | **Lich** | 🚩18 | 👣10 | ⚔️22 / 12 | 🧥20 / 3 | ❤️26 | ✨24 / 💪14 / 👁️20 / 🏃12 / 🫀26 | Casts spells |
 | **Luminara** | 🚩5 | 👣8 | ⚔️5 / 5 | 🧥5 / 0 | ❤️8 | ✨12 / 💪5 / 👁️5 / 🏃5 / 🫀5 | Psionics |
 | **Lupinin** | 🚩10 | 👣10 | ⚔️10 / 5 | 🧥9 / 0 | ❤️9 | ✨9 / 💪9 / 👁️7 / 🏃12 / 🫀5 | Pack Atk |
+| **Magma Carapace Bug** | 🚩15 | 👣14 | ⚔️16 / 10 | 🧥15 / 2 | ❤️16 | ✨9 / 💪16 / 👁️7 / 🏃16 / 🫀14 | Molten Shell (Melee attackers take d4 fire dmg), Magma Spit (1-Enc, 6sq line: 🏃^16 or 12 fire dmg), Immune (Fire) |
 | **Mech, Defense** | 🚩6 | 👣6 | ⚔️13 / 18 | 🧥5 / 3 | ❤️20 | ✨5 / 💪12 / 👁️9 / 🏃6 / 🫀20 | None |
 | **Meme Imp** | 🚩18 | 👣13 | ⚔️14 / 5 | 🧥14 / 0 | ❤️6 | ✨20 / 💪10 / 👁️16 / 🏃16 / 🫀6 | Random meme magic |
 | **Mercurial** | 🚩13 | 👣13 | ⚔️15 / 9 | 🧥13 / 1 | ❤️15 | ✨12 / 💪15 / 👁️11 / 🏃13 / 🫀6 | Shape Shift, Fluid Form, Immune (heat) |
@@ -90,6 +103,7 @@ Master indexed monster bestiary.
 | **Owlbear** | 🚩15 | 👣8 | ⚔️20 / 12 | 🧥16 / 2 | ❤️18 | ✨10 / 💪22 / 👁️10 / 🏃14 / 🫀18 | Ferocious charge |
 | **Paleserpent Psion** | 🚩10 | 👣11 | ⚔️22 / 7 | 🧥10 / 1 | ❤️23 | ✨12 / 💪10 / 👁️16 / 🏃12 / 🫀24 | Psionics |
 | **Paralith** | 🚩5 | 👣6 | ⚔️5 / 5 | 🧥5 / 0 | ❤️8 | ✨9 / 💪5 / 👁️5 / 🏃5 / 🫀5 | Contact Poison (Paralysis) |
+| **Paralith Sensor Tech** | 🚩10 | 👣10 | ⚔️10 / 7 | 🧥14 / 1 | ❤️14 | ✨10 / 💪8 / 👁️22 / 🏃10 / 🫀10 | Master Sensor Operator, Cowers When Cornered, Contact Toxin (🫀^13 or Stunned) |
 | **Plainsstrider** | 🚩17 | 👣13 | ⚔️24 / 9 | 🧥24 / 0 | ❤️20 | ✨9 / 💪18 / 👁️19 / 🏃24 / 🫀18 | -- Skills: Powerful Beak (Wnd * 2), |
 | **Rattlesanke Brute Termite** | 🚩13 | 👣6 | ⚔️13 / 24 | 🧥13 / 4 | ❤️50 | ✨9 / 💪24 / 👁️11 / 🏃16 / 🫀24 | Tentacle Tongue (GTH), Circular Mouth Bite (Bleeding), Mental Confusion, Echolocation, Immune (illusions) |
 | **Ravager** | 🚩7 | 👣8 | ⚔️9 / 6 | 🧥6 / 0 | ❤️18 | ✨12 / 💪9 / 👁️7 / 🏃7 / 🫀7 | Resist (Cold) |
@@ -145,6 +159,7 @@ Master indexed monster bestiary.
 | **Verdantmind** | 🚩5 | 👣6 | ⚔️5 / 7 | 🧥5 / 1 | ❤️18 | ✨12 / 💪6 / 👁️5 / 🏃5 / 🫀7 | Plant Magic, Mult Atk, Club Bash (Wnds *2), Immune (Mind Control) |
 | **Voidstalker** | 🚩19 | 👣18 | ⚔️22 / 7 | 🧥19 / 0 | ❤️38 | ✨12 / 💪15 / 👁️16 / 🏃22 / 🫀24 | Crush (Wnds * 2), Pocket Dimension, Startle (Stun), Dimensional Grab (Str^Str) |
 | **Warshade** | 🚩17 | 👣12 | ⚔️17 / 17 | 🧥15 / 3 | ❤️20 | ✨12 / 💪19 / 👁️13 / 🏃18 / 🫀22 | Orders, Necromancy, Punch (Knockback), Tough (Wnds-3) |
+| **Warshade Sensor Inquisitor** | 🚩19 | 👣13 | ⚔️17 / 12 | 🧥17 / 2 | ❤️26 | ✨18 / 💪15 / 👁️19 / 🏃16 / 🫀18 | Psionics, Tactical Orders, Mind Spike (👁️^17 or Stunned), Telekinetic Throw (💪^17 or Knockback + Prone) |
 | **Webweaver Strategist** | 🚩24 | 👣10 | ⚔️24 / 6 | 🧥24 / 0 | ❤️9 | ✨12 / 💪20 / 👁️24 / 🏃24 / 🫀6 | Orders, Web Magic |
 | **Were** | 🚩15 | 👣7 | ⚔️15 / 17 | 🧥15 / 3 | ❤️20 | ✨12 / 💪19 / 👁️11 / 🏃17 / 🫀19 | Immense Regen, Dark Magic, Claws (Bleeding), Bite (Wnds + 5), Transform (Dire Wolf, Werewolf), Howl or Gaze (Fear) |
 | **Werewolf** | 🚩18 | 👣10 | ⚔️20 / 12 | 🧥18 / 2 | ❤️18 | ✨12 / 💪20 / 👁️14 / 🏃18 / 🫀18 | Regeneration |
