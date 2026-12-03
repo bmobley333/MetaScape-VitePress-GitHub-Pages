@@ -4,7 +4,7 @@
       "id": "9786523e-0ed2-4900-8ffe-3485577a6cc0",
       "name": "Anthropos (mso)",
       "category": "Race",
-      "description": "Humanity lineage and adaptive humanoid archetype in SciFi setting.",
+      "description": "Evolved humanity (5'6\"-7'0\") with dog-sharp hearing, high adaptability, +1 Max Luck, status-marking jewelry, and a tactical doctrine that considers any 'fair fight' foolish. Racial weapons: Sonic Sword, Sonic Disrupter, Render, Force Gauntlet, Combat Knife, Underbarrel Grenade Launcher.",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     },
@@ -20,7 +20,7 @@
       "id": "67e7d448-cc90-48f7-8e38-8e3af669481f",
       "name": "Banner Lord",
       "category": "Class",
-      "description": "Banner abilities",
+      "description": "Battlefield standard-bearer anchoring allies around a radiant war banner (Sunburst Standard) to rally formations, bolster morale, and project tactical command across the front line.",
       "created_at": "2026-10-11T20:10:22.302+00:00",
       "owner": "jadoha22@gmail.com"
     },
@@ -28,7 +28,7 @@
       "id": "66159040-b06b-4906-8bad-63df58ec9301",
       "name": "Bard",
       "category": "Class",
-      "description": "Inspirational performers wielding sonic harmonies, tactical buffs, and hypnotic tricks.",
+      "description": "Charismatic sonic performer blending battlefield buffs (Inspiring Tune, Battle Rhythm, Rally Song), sharp control (Cutting Words, Hypnotic Performance, Lullaby), and Sonic Daggers with diplomatic and roguish versatility.",
       "created_at": "2026-08-30T21:26:11.603538+00:00",
       "owner": "Designer"
     },
@@ -36,7 +36,7 @@
       "id": "61371716-0eac-4096-997e-222dd8f0c917",
       "name": "Bio-Gunner (mso)",
       "category": "Class",
-      "description": "Bio-weaponry and heavy organic munitions specialist.",
+      "description": "Ranged and hurled bio-munitions specialist wielding living Kryllian weaponry that spits caustic acid, fires burrowing needlers, or ensnares foes in adhesive webs. Includes +1 conditioning to Biotech, Ranged, Hurled, Dexterity, Speed, and Fortitude.",
       "created_at": "2026-09-05T23:12:06.037047+00:00",
       "owner": "Designer"
     },
@@ -44,7 +44,7 @@
       "id": "697597a8-315f-4194-9a8b-8f7ea9ef6f2d",
       "name": "Bio-Warrior (mso)",
       "category": "Class",
-      "description": "Genetically modified biological combat vanguard.",
+      "description": "Genetically conditioned biological close-combat vanguard mastering living organic blades, venomous grafts, and guiding squads through hazardous alien terrain. Includes +1 conditioning to Biotech, Melee, Strength, Def, Nish, and Fortitude.",
       "created_at": "2026-09-05T23:12:06.037047+00:00",
       "owner": "Designer"
     },
@@ -68,7 +68,7 @@
       "id": "a5ce7e9a-655f-4144-a421-995c2d68dc10",
       "name": "Calemora (mso)",
       "category": "Race",
-      "description": "Proud, powerful humanoid race known for honorable combat and heavy weaponry.",
+      "description": "Massive (5'6\", 350 lb) copper-skinned, all-male warrior-monks bound by the strict Code of the Dragon; they sense sound through chest/back skin receptors, see in infrared, meditate 4 hours instead of sleeping, and completely ignore physical pain. Racial weapons: Ka Jung solar blade, Hook-Pa, Ba-Shonk, Kray, Ra-oot, Ta-oon, Sword, Axe.",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     },
@@ -92,7 +92,7 @@
       "id": "9b195ea2-cc92-44c7-ba03-7a225da74bd9",
       "name": "Cyber Warrior (mso)",
       "category": "Class",
-      "description": "Cybernetically enhanced DHA frontline fighter.",
+      "description": "Frontline cyborg juggernaut who treats flesh as a starting chassis—reinforcing skeleton, limbs, and senses with heavy cybernetic plating, modular forearm weapons, and half-price CyberTech implants. Includes +1 conditioning to Cybernetics, Fortitude, and Vitality.",
       "created_at": "2026-09-05T23:12:06.037047+00:00",
       "owner": "Designer"
     },
@@ -108,7 +108,7 @@
       "id": "399187e7-4d3e-402e-a013-be83d19cf1a3",
       "name": "Destron (mso)",
       "category": "Class",
-      "description": "Heavy demolition and destructive warfare operative.",
+      "description": "Walking technological dreadnought clad in heavy power-assisted armor packing demolitions, vehicle gunnery, and high-firepower artillery. Includes +1 conditioning to Technology, Strength, Ranged, and Dexterity.",
       "created_at": "2026-09-05T23:12:06.037047+00:00",
       "owner": "Designer"
     },
@@ -116,7 +116,7 @@
       "id": "72faa8d7-e306-41dc-bc30-812e5e67ad11",
       "name": "Draca (mso)",
       "category": "Race",
-      "description": "Reptilian/draconic lineage with natural resilience and predatory instincts.",
+      "description": "Towering (6'0\"-7'6\", 250-430 lb) scaled reptilian carnivores with razor jaws, +1 Natural AR, 270-degree monochrome vision, hot tempers, and religious reverence for ancestral cybernetic implants riveted directly to bone (vulnerable to extreme cold). Racial weapons: Bolt Sword, Drac-Maul, Scythe-Cannon, Manta.",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     },
@@ -124,7 +124,7 @@
       "id": "7a90ae75-9914-47d1-860a-f83a637619f3",
       "name": "Dragon (mso)",
       "category": "Class",
-      "description": "Elite DHA heavy assault operative with incendiary arsenal.",
+      "description": "Unarmed martial-arts Grand Master trained in the Calemoran Catong of the Dragon—combining blinding initiative, multi-target flurry strikes, melee counter-ripostes, and life-draining palm heals. Includes +1 conditioning to Natural Def, Nish, Speed, and Strength.",
       "created_at": "2026-09-05T23:12:06.037047+00:00",
       "owner": "Designer"
     },
@@ -140,7 +140,7 @@
       "id": "ec8c5bb1-d1ad-4f4f-877c-78839e932cc3",
       "name": "Dwarf",
       "category": "Race",
-      "description": "Dwarf racial archetype and ancestral traits.",
+      "description": "Stout mountain-forged folk boasting +1 Natural AR (Tough Hide), +5 vs poisons and toxins, and Advantage on stonework detection. Unlocks ancestral rune-carving, Earthshaper, Iron Hide, and masterwork axes, hammers, and siege engineering.",
       "created_at": "2026-08-30T21:26:11.219767+00:00",
       "owner": "Designer"
     },
@@ -148,7 +148,7 @@
       "id": "d778d550-29d9-427b-b846-3a8b1898c772",
       "name": "Dwarf - Blackaxe Clan",
       "category": "Race",
-      "description": "Subclan of mountain dwarves renowned for tunnel bastions and iron resilience.",
+      "description": "Hardened mountain subclan built for tunnel bastions and unbroken shield lines—sharing +1 Natural AR, Poison Resistance, and Stonecunning alongside siege gunnery, Forge-Touched endurance, and Blackaxe clan martial prowess.",
       "created_at": "2026-08-30T21:26:11.257461+00:00",
       "owner": "Designer"
     },
@@ -156,7 +156,7 @@
       "id": "8c1b8090-5a9f-4523-a5e3-782b0c7f511b",
       "name": "Elf",
       "category": "Race",
-      "description": "Elven grace, keen senses, and woodland mobility.",
+      "description": "Graceful woodland lineage combining Keen Senses (Advantage on Perception/Awareness), +1 Movement Rate (Swift Step), and effortless wild-terrain traversal. Excels with ancestral bows, Fey Step teleports, and moonlight glamour.",
       "created_at": "2026-08-30T21:26:11.289027+00:00",
       "owner": "Designer"
     },
@@ -164,7 +164,7 @@
       "id": "373293b0-4a1d-44f3-afa3-abee5339362c",
       "name": "Fairy",
       "category": "Race",
-      "description": "Fey-touched tricksters and illusion weavers with natural flight.",
+      "description": "Fey-touched aerial tricksters gifted with +1 Max Luck (Fortune's Child), safe Pixie Gliding (immune to fall damage), and Winged Flight—offset by Arcane Volatility on Magic natural 1s. Masters of Fey Glamour, Glitterdust, and illusion.",
       "created_at": "2026-08-30T21:26:11.319522+00:00",
       "owner": "Designer"
     },
@@ -172,7 +172,7 @@
       "id": "94d8a26a-788b-442e-9760-62fd16754ccb",
       "name": "Form - Giant",
       "category": "Class",
-      "description": "Colossal martial power, iron endurance, and unstoppable momentum.",
+      "description": "Shapeshifter combat form delivering colossal melee power, iron endurance, and battlefield throws—crushing lines with Colossal Charge, Titan's Grip, Rip & Throw, and Skull Crusher.",
       "created_at": "2026-08-30T21:26:11.635358+00:00",
       "owner": "Designer"
     },
@@ -180,7 +180,7 @@
       "id": "d6b4971b-7375-4c7a-a31d-7f9cac22d5a1",
       "name": "Form - Nymph",
       "category": "Class",
-      "description": "Glamour assault, graceful evasion, and enchanting battlefield presence.",
+      "description": "Shapeshifter combat form focused on alluring misdirection, evasive speed, and psychic disruption via Glamour Assault, Charm Veil, Mirage Projection, and Self-Healing Essence.",
       "created_at": "2026-08-30T21:26:11.666772+00:00",
       "owner": "Designer"
     },
@@ -188,7 +188,7 @@
       "id": "d5172c6e-350f-4c79-9aed-a38b240c3ca6",
       "name": "Form - Pixie",
       "category": "Class",
-      "description": "Microscopic combatant with tiny terror strikes and illusory swarms.",
+      "description": "Microscopic shapeshifter form leveraging stealth, aerial mobility, and disorienting swarms via Fade Into Dust, Illusory Army, Raven Wings, and Tiny Terror strikes.",
       "created_at": "2026-08-30T21:26:11.698041+00:00",
       "owner": "Designer"
     },
@@ -204,7 +204,7 @@
       "id": "ebfa6632-7ef0-4368-b4d2-b9b86eb37e99",
       "name": "Gnome",
       "category": "Race",
-      "description": "Resourceful inventors and cunning gadgeteers.",
+      "description": "Clever inventors and unpredictable gadgeteers blessed with +1 Max Luck (Fortune's Child) and volatile arcane sparks. Deploy Clockwork Allies, Quick Fix jury-rigs, Tinker Sparks, Minor Illusions, and alchemical contraptions.",
       "created_at": "2026-08-30T21:26:11.352152+00:00",
       "owner": "Designer"
     },
@@ -212,7 +212,7 @@
       "id": "1baaefc5-59a9-4af2-9cae-17f227936769",
       "name": "Goblin",
       "category": "Race",
-      "description": "Scrappy survivalists and trash-tech scavengers.",
+      "description": "Scrappy, fast-footed scavengers with +1 Movement Rate (Swift Step) and +1 Natural AR (Tough Hide). Thrive on ambush instincts, Scrap Bombs, Tinker Traps, Trash Shields, and chaotic pack tactics.",
       "created_at": "2026-08-30T21:26:11.384516+00:00",
       "owner": "Designer"
     },
@@ -220,7 +220,7 @@
       "id": "48cb8275-2a54-4e32-984d-8ffa95087683",
       "name": "Half-Orc",
       "category": "Race",
-      "description": "Umbral warriors balancing primal stamina with tactical ferocity.",
+      "description": "Umbral-touched frontline warriors pairing +1 Natural AR with Relentless Stamina (stay at 1 Vit once per encounter when dropped to 0). Channel Ash-forged Grit, Obsidian Skin, Dusk Howl, and short-range Umbral Steps.",
       "created_at": "2026-08-30T21:26:11.415872+00:00",
       "owner": "Designer"
     },
@@ -236,7 +236,7 @@
       "id": "d87952d1-8d90-415d-9648-c0d3389d8c1b",
       "name": "Healer",
       "category": "Class",
-      "description": "Master of restoration, protective wards, and curative vital energies.",
+      "description": "Dedicated restoration specialist keeping the party alive through Healing Light, Mass Heal, Revive, and Sanctuary—backed by protective Wards, Blessings, and alchemical/mental discipline.",
       "created_at": "2026-08-30T21:26:11.728908+00:00",
       "owner": "Designer"
     },
@@ -244,7 +244,7 @@
       "id": "b23f64d5-ef4b-48b2-b093-febaeb368e6a",
       "name": "Healer - Sun-Devoted",
       "category": "Class",
-      "description": "Solar conduit channeling radiant beams and blazing vitality.",
+      "description": "Radiant solar conduit combining high-output healing (Greater Healing Light, Dawn's Aegis) with blazing offensive smites (Solar Burst, Radiant Smite, Blinding Wings) and corruption resistance.",
       "created_at": "2026-08-30T21:26:11.761839+00:00",
       "owner": "Designer"
     },
@@ -252,7 +252,7 @@
       "id": "2b6f2ad8-f790-43b9-8935-011a68c5adc8",
       "name": "Healer - Verdant Sentinel",
       "category": "Class",
-      "description": "Druidic protector cultivating healing groves and herbal remedies.",
+      "description": "Druidic grove guardian blending restorative herbs (Healing Grove, Herbal Tincture) with living botanical control (Thorn Wall, Vine Snare, Carnivorous Plants, Spore Cloud) and thorny melee defense.",
       "created_at": "2026-08-30T21:26:11.79436+00:00",
       "owner": "Designer"
     },
@@ -260,7 +260,7 @@
       "id": "7e7991fb-5de3-4666-9a17-7fdf7b426c82",
       "name": "Human",
       "category": "Race",
-      "description": "Versatile, ambitious, and resolute core humanoid archetype.",
+      "description": "Versatile, resolute pioneers featuring Adaptable Spirit (learn 1 extra skill without path restrictions). Built for steady all-around play with Battle Drills, Human Grit, Peak-Bred Endurance, and diplomatic leadership.",
       "created_at": "2026-08-30T21:26:11.446721+00:00",
       "owner": "Designer"
     },
@@ -268,7 +268,7 @@
       "id": "ed124c78-526c-4e99-b058-f32d591e5b99",
       "name": "Human - Bloodmarked",
       "category": "Race",
-      "description": "Lineage carrying ancient bloodlines and veiled psionic whispers.",
+      "description": "Ancient oath-bound human lineage pairing Adaptable Spirit with volatile arcane bloodlines. Channel Cursefire Spears, Blood Oath Brands, Legion's Might, and ancestral whispers at the risk of chaotic surges.",
       "created_at": "2026-08-30T21:26:11.47748+00:00",
       "owner": "Designer"
     },
@@ -284,7 +284,7 @@
       "id": "bf5831cc-d495-4766-9139-c8aa78f71c80",
       "name": "Kryll (mso)",
       "category": "Race",
-      "description": "Insectoid species possessing chitinous armor, rapid swarming, and hive mind reflexes.",
+      "description": "Five-foot, 300-540 lb mantis-ant insectoid hive warriors (genderless caste) with +1 Natural AR, 360-degree UV/starlight vision, zero sleep (24/7 active, eating every 5-6 hours), poison/disease resistance, and unrivaled mastery of living organic armor and bio-weapons (weak jumpers and sprinters).",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     },
@@ -324,7 +324,7 @@
       "id": "2fd2c87e-57a0-4cb7-8903-121fb288ddac",
       "name": "Mage - Elemental",
       "category": "Class",
-      "description": "Elemental sorcery commanding lava pools, fireballs, and lightning spirals.",
+      "description": "Classic high-impact elemental evoker commanding Fireball, Flame Wave, Lightning Jolt, Frost Nova, and Lava Pools—balanced with Elemental Armor, Ice Shield, and Storm Call battlefield control.",
       "created_at": "2026-08-30T21:26:11.825225+00:00",
       "owner": "Designer"
     },
@@ -332,7 +332,7 @@
       "id": "12cc5fea-2712-4696-bd1d-57dc7fa1d43b",
       "name": "Mage - Geomancer",
       "category": "Class",
-      "description": "Earth shaper manipulating stone, sinkholes, and earthen portals.",
+      "description": "Tectonic earth-shaper reshaping terrain with Fissures, Sinkholes, Rockslides, and Putty Portals while hardening defenses via Stoneform Skin and summoning earthen Golems.",
       "created_at": "2026-08-30T21:26:11.856452+00:00",
       "owner": "Designer"
     },
@@ -340,7 +340,7 @@
       "id": "72ff3e9e-6113-4725-a58b-2ce453d76fbc",
       "name": "Mage - Magnetic",
       "category": "Class",
-      "description": "Kinetic telekinetic specialist weaponizing ferrous blades and metal storms.",
+      "description": "Kinetic metal-bender weaponizing ferrous blades and magnetic storms—unleashing Knife Barrages, Disarm Pulls, Polarized Armor, and ricochet tricks with streetwise agility.",
       "created_at": "2026-08-30T21:26:11.887173+00:00",
       "owner": "Designer"
     },
@@ -348,7 +348,7 @@
       "id": "0d85c025-d956-4e99-bbf4-27f13612fe2f",
       "name": "Mage - Void Magic",
       "category": "Class",
-      "description": "Occult void channeler conjuring dark surges and eclipse shadows.",
+      "description": "Occult planar arcanist tearing rifts and draining essence with Death Ray, Void Strike, Life Drain, Eclipse, and instant Ghost Walk / Portal Step teleportation.",
       "created_at": "2026-08-30T21:26:11.917762+00:00",
       "owner": "Designer"
     },
@@ -356,7 +356,7 @@
       "id": "3eb45671-50f0-461d-af8b-e6b067c4012a",
       "name": "Marine (mso)",
       "category": "Class",
-      "description": "DHA frontline marine specialist in heavy combat operations.",
+      "description": "Versatile augmented military vanguard built for mobile medium-range rifle firefights, tactical grenades, field triage, and combat survival in sealed armor. Includes +1 conditioning to Technology, Ranged, Dexterity, Strength, and Fortitude.",
       "created_at": "2026-09-05T23:12:06.037047+00:00",
       "owner": "Designer"
     },
@@ -364,7 +364,7 @@
       "id": "2d21d3b9-e117-4a71-bb9f-30e81aa7f258",
       "name": "Martial Artist - Blade Saint",
       "category": "Class",
-      "description": "Dual-blade perfectionist mastering rapid sweeps and unbending parries.",
+      "description": "Dual-blade perfectionist weaving fluid stances (Balance of Steel, Defiance Stance) into Flurry of Blows, Twin Katar Sweeps, Cyclone Kicks, and unbending Steel Lotus parries.",
       "created_at": "2026-08-30T21:26:11.948708+00:00",
       "owner": "Designer"
     },
@@ -396,7 +396,7 @@
       "id": "5b794094-bf13-44a1-9b0a-cb1bf40ed5eb",
       "name": "Mensi (mso)",
       "category": "Class",
-      "description": "Psionic and mental warfare specialist within DHA.",
+      "description": "Paranormal telepath and telekineticist focusing disciplined thought into mental blasts, mind control, danger sense, and telekinetic force manipulation. Includes +1 conditioning to Will Power, Charisma, and Nish.",
       "created_at": "2026-09-05T23:12:06.037047+00:00",
       "owner": "Designer"
     },
@@ -404,7 +404,7 @@
       "id": "8f6c45c6-3907-4a1c-9e3a-6b1c3b4d61d6",
       "name": "Monk",
       "category": "Class",
-      "description": "Disciplined ascetic channeling ki strikes, inner peace, and agile martial arts.",
+      "description": "Disciplined ki-channeling ascetic shifting across animal stances (Cobra, Crane, Monkey, Turtle, Umbral) with Deflect Missiles, Wall Run, Pressure-Point Strikes, and restorative self-healing.",
       "created_at": "2026-08-30T21:26:11.979831+00:00",
       "owner": "Designer"
     },
@@ -412,7 +412,7 @@
       "id": "8251d4bc-69bd-494f-ab60-14b729d6ec04",
       "name": "Mutak (mso)",
       "category": "Class",
-      "description": "Mutated DHA operative with bio-adaptive combat abilities.",
+      "description": "Psychosomatic body-master who consciously commands adrenaline, tissue density, parkour agility, and rapid cellular regeneration for superhuman durability and hand-to-hand lethality. Includes +1 conditioning to Fortitude, Will Power, and Vitality.",
       "created_at": "2026-09-05T23:12:06.037047+00:00",
       "owner": "Designer"
     },
@@ -420,7 +420,7 @@
       "id": "d0f2ecc7-e304-494b-8268-d248681aea63",
       "name": "Nelf",
       "category": "Race",
-      "description": "Fey-hybrid forest folk with nimble reflexes and cheerful bluffing.",
+      "description": "Nimble fey-hybrid forest folk blending Keen Senses (Advantage on Perception/Awareness), +1 Movement Rate, and Nature Attunement with Halfling Courage, Hearth Magic, Cheerful Bluffs, and Pocket Luck.",
       "created_at": "2026-08-30T21:26:11.508776+00:00",
       "owner": "Designer"
     },
@@ -428,7 +428,7 @@
       "id": "19151894-ce78-47a6-973c-6f45d5917e09",
       "name": "Nymph",
       "category": "Race",
-      "description": "Nature spirits wielding glamour shifts and terrain deception.",
+      "description": "Enchanting nature spirits untouched by rough wilderness terrain (Nature Attunement) who dissolve into radiant mist on death. Weave Glamour Shifts, Illusory Terrain, Water Breathing, and druidic restoration.",
       "created_at": "2026-08-30T21:26:11.540175+00:00",
       "owner": "Designer"
     },
@@ -436,7 +436,7 @@
       "id": "42d96d82-d8d3-49c8-bc6e-cd0bc118978d",
       "name": "Orc",
       "category": "Race",
-      "description": "Powerful martial tribe members possessing iron stamina and fierce clan bonds.",
+      "description": "Fierce tribal powerhouses combining +1 Natural AR (Tough Hide) with Relentless Stamina (refuse to fall at 0 Vit once per encounter). Dominate brawls through Blood Fury, Reckless Charges, Savage Strikes, and gate-smashing might.",
       "created_at": "2026-08-30T21:26:11.571502+00:00",
       "owner": "Designer"
     },
@@ -452,7 +452,7 @@
       "id": "1df51f71-8c0c-4c70-aa4a-7a04a1015c09",
       "name": "Psionics",
       "category": "Class",
-      "description": "Mentalist bending kinetic force, telepathy, and levitation.",
+      "description": "Pure telekinetic and telepathic mentalist bending objects and minds via Telepathy, Mind Probe, Move Object, Force Shield, Levitation, and crushing psychic Blasts.",
       "created_at": "2026-08-30T21:26:12.011485+00:00",
       "owner": "Designer"
     },
@@ -460,7 +460,7 @@
       "id": "1b2a36ae-f37f-4aef-9fd6-cd151ebad1a7",
       "name": "Psionics - Sentinel",
       "category": "Class",
-      "description": "Mental bastion forming thought blades and cognitive shields.",
+      "description": "Frontline psychic blade-warden forming weapons and armor from pure thought—striking with Psionic Blades, Mind Lances, Blink Assaults, and Uncanny Mental Reflex dodges.",
       "created_at": "2026-08-30T21:26:12.042+00:00",
       "owner": "Designer"
     },
@@ -468,7 +468,7 @@
       "id": "bb400f71-93ee-45e4-8e83-ad03735bfc9c",
       "name": "Psychosomatics",
       "category": "Class",
-      "description": "Body-mind bio-enhancer supercharging physical durability and leaping bounds.",
+      "description": "Body-mind bio-enhancer who channels mental focus into superhuman physical conditioning, athletic leaps, cellular resilience, and high-impact martial proficiency.",
       "created_at": "2026-08-30T21:26:12.072944+00:00",
       "owner": "Designer"
     },
@@ -500,7 +500,7 @@
       "id": "22e1d31c-b497-4626-8702-f8cdb885064b",
       "name": "Shanask (mso)",
       "category": "Race",
-      "description": "Ancient super-race of reality architects with unmatched psionic and cosmic mastery.",
+      "description": "Ageless 6'6\" cosmic enigmas veiled in unremovable, self-repairing black robes (AR derived from Mind) with glowing eyes; immune to vacuum, poison, disease, bleeding, and unconsciousness, moving in trackless silence and speaking in unrecordable whispers—never touch living beings and rely on twin mystical flasks to heal. Racial weapons: Sorce Saber, Sorce Crystal, Implosion Ball.",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     },
@@ -508,7 +508,7 @@
       "id": "d970eef2-8518-4a51-a1af-bb0dde5461aa",
       "name": "Ship Officer Astrogation (mso)",
       "category": "Ship Officer",
-      "description": "Hyperspace and stellar navigation specialist calculating jump vectors.",
+      "description": "Plots hyperspace jump vectors, stellar courses, and deep-space sensor navigation.",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     },
@@ -516,7 +516,7 @@
       "id": "22c8aa74-72d4-43d0-85a6-cafc6c5024a8",
       "name": "Ship Officer Captain (mso)",
       "category": "Ship Officer",
-      "description": "Commanding officer directing starship operations, crew morale, and overall tactical strategy.",
+      "description": "Commands bridge operations, crew morale, and starship strategy (+2 to ship system ops).",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     },
@@ -524,7 +524,7 @@
       "id": "1704f6f6-8f40-41a5-ba9c-76572ea97237",
       "name": "Ship Officer Comms (mso)",
       "category": "Ship Officer",
-      "description": "Communications officer managing sensor arrays, electronic warfare, and transmissions.",
+      "description": "Runs ship sensor arrays, electronic warfare, alien translations, and tactical transmissions.",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     },
@@ -532,7 +532,7 @@
       "id": "6de04972-fc04-4cd5-9b03-8fa0619add95",
       "name": "Ship Officer Engineer (mso)",
       "category": "Ship Officer",
-      "description": "Chief engineer managing reactor cores, power distribution, and vessel damage control.",
+      "description": "Manages reactor cores, power routing, transporters, tractor beams, and hull/system repairs.",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     },
@@ -540,7 +540,7 @@
       "id": "679b048c-0308-4bc9-9251-ba2afbfe3344",
       "name": "Ship Officer Fighter Pilot (mso)",
       "category": "Ship Officer",
-      "description": "Ace starfighter pilot excelling in dogfights, escort missions, and space interception.",
+      "description": "Flies small craft and starfighters in dogfights, escort runs, and space intercepts.",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     },
@@ -548,7 +548,7 @@
       "id": "bc0dcada-3728-4335-bade-641527579430",
       "name": "Ship Officer Helm (mso)",
       "category": "Ship Officer",
-      "description": "Flight navigator and helmsman executing orbital maneuvers, docking, and evasive flight.",
+      "description": "Pilots the main starship through orbital maneuvers, docking, and evasive combat flight.",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     },
@@ -556,7 +556,7 @@
       "id": "eb4336dc-ffcd-4aa9-a180-d56e4602409d",
       "name": "Ship Officer Medic (mso)",
       "category": "Ship Officer",
-      "description": "Chief medical officer providing trauma care, bio-scans, and crew life support.",
+      "description": "Handles trauma surgery, medtech bio-scans, cybernetic triage, and crew life support.",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     },
@@ -564,7 +564,7 @@
       "id": "6c6a3342-22d0-49de-8f0a-76ef14be437d",
       "name": "Ship Officer Programmer (mso)",
       "category": "Ship Officer",
-      "description": "Cyber warfare and shipboard mainframe specialist managing AI firewalls and subroutines.",
+      "description": "Controls shipboard mainframes, AI firewalls, comtech, and counter-security hacking.",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     },
@@ -572,7 +572,7 @@
       "id": "a6b487b2-5e61-40ae-9a53-f8398da85a43",
       "name": "Ship Officer Scientist (mso)",
       "category": "Ship Officer",
-      "description": "Science officer conducting planetary scans, anomalous analysis, and research.",
+      "description": "Conducts planetary sensor sweeps, anomaly analysis, transporters, and field research.",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     },
@@ -580,7 +580,7 @@
       "id": "d59ba844-d990-4281-8b6a-c4b8ef854bec",
       "name": "Ship Officer Tactical (mso)",
       "category": "Ship Officer",
-      "description": "Weapons officer operating starship turrets, torpedo banks, and shield harmonics.",
+      "description": "Operates starship weapon turrets, torpedoes, demolitions, shields, and cloaking.",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     },
@@ -588,7 +588,7 @@
       "id": "a9129c50-85db-4deb-bb98-e4f766b0b21d",
       "name": "Ship Officer Tech (mso)",
       "category": "Ship Officer",
-      "description": "Maintenance and hardware technician keeping ship systems and drones operational.",
+      "description": "Maintains shipboard hardware, drones, tractor beams, transporters, and field electronics.",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     },
@@ -620,7 +620,7 @@
       "id": "5c719048-606a-48b4-b6a3-8e6f2a10f7f9",
       "name": "Starborn Ranger",
       "category": "Class",
-      "description": "Cosmic tracker and precision marksman with nano-targeting optics.",
+      "description": "High-tech cosmic scout and precision sniper deploying Holo-Cloaks, Holo-Clones, Nano-Scopes, Target Lock, and Quantum Climbing Gear for lethal long-range ambushes.",
       "created_at": "2026-08-30T21:26:12.10437+00:00",
       "owner": "Designer"
     },
@@ -652,7 +652,7 @@
       "id": "6258a0c9-9cc0-4fce-b3a0-5a73654930a8",
       "name": "Thief - Assassin",
       "category": "Class",
-      "description": "Shadow operative specializing in stealth strikes, poisons, and vanishing acts.",
+      "description": "Lethal shadow operative specializing in Backstab, Vitals Strikes, Poisons, Shadow Step, Vanish, and trap/lock mastery to eliminate priority targets before they can react.",
       "created_at": "2026-08-30T21:26:12.138152+00:00",
       "owner": "Designer"
     },
@@ -668,7 +668,7 @@
       "id": "b0232465-7798-4cbc-9341-aa191b3da38f",
       "name": "Trickster",
       "category": "Class",
-      "description": "Illusionist and misdirection expert using smoke bombs and feints.",
+      "description": "Master of illusion, misdirection, and tactical sabotage—disrupting enemies with Doppelganger Bluffs, Smoke Bombs, Flash Steps, Neon Mirages, and Time Flickers.",
       "created_at": "2026-08-30T21:26:12.168773+00:00",
       "owner": "Designer"
     },
@@ -676,7 +676,7 @@
       "id": "26465476-595b-46e3-9fa4-551f333244ad",
       "name": "Unique - Bio Engineer",
       "category": "Class",
-      "description": "Genetic modifier deploying biological weaponry and hive swarms.",
+      "description": "Genetic modifier deploying living bio-weapons, Spider Armor, Hive Link Swarms, and Encapsulation Beetles alongside Accelerated Healing and symbiotic combat boosts.",
       "created_at": "2026-08-30T21:26:12.201154+00:00",
       "owner": "Designer"
     },
@@ -708,7 +708,7 @@
       "id": "7e0cc17f-045b-4977-ad1c-b1b4bc905550",
       "name": "Warlock (mso)",
       "category": "Class",
-      "description": "Dark sorcery and occult-tech combat conduit.",
+      "description": "Mystical defender and occult-tech conduit channeling the reality-warping planar energies of the Sorce (Sorce Kit free) alongside stealth, intellect, and domination. Includes +1 conditioning to Luck, Intelligence, and Nish.",
       "created_at": "2026-09-05T23:12:06.037047+00:00",
       "owner": "Designer"
     },
@@ -716,7 +716,7 @@
       "id": "d6ff1445-bcd1-4ebe-a83d-cbb85bc0a760",
       "name": "Warrior",
       "category": "Class",
-      "description": "Battle-tested frontline fighter mastering combat stances and battle trances.",
+      "description": "Versatile frontline fighter mastering weapons, armor, and shields alongside Battle Trance, Berserker Rage, Whirlwind Strike, Weapon Breaker, and Second Wind recovery.",
       "created_at": "2026-08-30T21:26:12.231973+00:00",
       "owner": "Designer"
     },
@@ -724,7 +724,7 @@
       "id": "dd17e416-bc71-444e-89d5-824a7214ad52",
       "name": "Warrior - Aetherblade",
       "category": "Class",
-      "description": "Phasing skirmisher blending weapon strikes with dimensional blinks.",
+      "description": "Dimensional skirmisher blending crisp swordplay with Aether Step blinks, Aether Clones, Phasing Thrusts, and Blade Barrier telekinetic parries.",
       "created_at": "2026-08-30T21:26:12.26314+00:00",
       "owner": "Designer"
     },
@@ -732,7 +732,7 @@
       "id": "ca4951a9-9bf1-42a9-a8c6-721a03f603a0",
       "name": "Warrior - Bloodfang Berserker",
       "category": "Class",
-      "description": "Ferocious rage-fueled berserker channeling predatory frenzy and lifesteal.",
+      "description": "Predatory rage-fueled shock fighter tapping into Lycanthropy, Blood Frenzy, Predator's Leap, and Shredding Cyclones to tear through lines and sustain via primal ferocity.",
       "created_at": "2026-08-30T21:26:12.293832+00:00",
       "owner": "Designer"
     },
@@ -740,7 +740,7 @@
       "id": "69af6145-2a7f-430a-8873-767368030b83",
       "name": "Warrior - Cursed Spartan",
       "category": "Class",
-      "description": "Unyielding phalanx defender fueled by the fallen and stubborn defiance.",
+      "description": "Unyielding phalanx defender powered by oath-bound defiance—holding formations with Shield Interpose, Ghost Phalanx, Bronze Discipline, SpearCircle, and heroic Last Stands.",
       "created_at": "2026-08-30T21:26:12.324402+00:00",
       "owner": "Designer"
     },
@@ -748,7 +748,7 @@
       "id": "306509ac-81b3-4a3d-b5ed-daaae7ff757f",
       "name": "Warrior - Inferno Vanguard",
       "category": "Class",
-      "description": "Heavily armored vanguard unleashing molten core bursts and cybernetic power.",
+      "description": "Heavily armored cyber-pyro juggernaut unleashing Molten Core bursts, Plasma Breath, Incendiary Barrages, and Subdermal Armor with cybernetic servos and thermal immunity.",
       "created_at": "2026-08-30T21:26:12.355341+00:00",
       "owner": "Designer"
     },
@@ -756,7 +756,7 @@
       "id": "17fa01ac-3565-4fa3-81c6-4630bdda8601",
       "name": "Warrior - Lifestealer",
       "category": "Class",
-      "description": "Vampiric dread knight draining enemy vitality into dark shields.",
+      "description": "Vampiric dread knight draining enemy vitality into dark shields via Blood Strike, Fill The Red Pool, Necrosis, Mesmerise, and elusive Shadow Meld ambushes.",
       "created_at": "2026-08-30T21:26:12.387904+00:00",
       "owner": "Designer"
     },
@@ -764,7 +764,7 @@
       "id": "8783764f-fc9f-4cbf-93de-5e5a56415420",
       "name": "Warrior - Punk",
       "category": "Class",
-      "description": "Gritty street brawler wielding improvised weapons and adrenaline surges.",
+      "description": "Scrappy street brawler turning improvised weapons, Adrenaline Surges, Smoke Bombs, and irreverent taunts into chaotic, hard-hitting urban combat momentum.",
       "created_at": "2026-08-30T21:26:12.418951+00:00",
       "owner": "Designer"
     },
@@ -772,7 +772,7 @@
       "id": "107d43c4-af5f-4cb3-9df8-f7e8e64e13d9",
       "name": "Warrior - Ranger",
       "category": "Class",
-      "description": "Wilderness scout excelling in acrobatics, rapid evasion, and ranged volleys.",
+      "description": "Agile wilderness tracker combining Deadeye Shots, Ranger's Mark, Camouflage, Evasion, and Animal Empathy to dominate ranged skirmishes and treacherous terrain.",
       "created_at": "2026-08-30T21:26:12.450485+00:00",
       "owner": "Designer"
     },
@@ -780,7 +780,7 @@
       "id": "2196616a-c079-46f1-b673-2e21b5afd379",
       "name": "Warrior - Shield",
       "category": "Class",
-      "description": "Bulwark guardian executing avalanche drives and ancestral shield blocks.",
+      "description": "Immovable bulwark guardian smashing enemy lines with Avalanche Drive, Shield Rush, Stonewall, Disarm Riposte, and Ancestral Guard team protection.",
       "created_at": "2026-08-30T21:26:12.483279+00:00",
       "owner": "Designer"
     },
@@ -788,7 +788,7 @@
       "id": "1f56fc3b-8aa4-4cf2-b8aa-c1104d75c05d",
       "name": "Warrior (mso)",
       "category": "Class",
-      "description": "DHA assault warrior specializing in melee and tactical combat.",
+      "description": "Elite close-quarters weapons master blending high-tech melee blades, exotic polearms, shields, ambidexterity, and knightly battlefield tactics. Includes +1 conditioning to Nish, Speed, Melee, Strength, Natural Def, and Fortitude.",
       "created_at": "2026-09-05T23:12:06.037047+00:00",
       "owner": "Designer"
     },
@@ -804,7 +804,7 @@
       "id": "16f28081-4498-4dfb-9e34-6ba2ed6ffb1b",
       "name": "Zin-Shee Female (mso)",
       "category": "Race",
-      "description": "Zin-Shee matriarchal lineage with formidable physical and tactical prowess.",
+      "description": "Agile, aristocratic bipedal felines (leopard/tiger/panther fur, retractable claws, starlight vision, cat-naps every 6 hours) gifted with glowing-eyed psionic talent, theatrical flair, and clean, lethal finesse weapons. Racial weapons: Pulse Laser Pistol/Carbine, Fang-Rifle, Screamer, Shirrac, Warrior Claws.",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     },
@@ -812,7 +812,7 @@
       "id": "488ac6d5-026d-49e8-8109-3990017ba108",
       "name": "Zin-Shee Male (mso)",
       "category": "Race",
-      "description": "Zin-Shee male warrior caste with disciplined martial endurance.",
+      "description": "Disciplined 5'6\"-6'6\" feline warrior caste sharing Zin-Shee cat-like reflexes, starlight senses, retractable claws, and dapper noble style—cannot possess psionics, compensated with superior raw physical combat prowess and martial endurance. Racial weapons: Pulse Laser Pistol/Carbine, Fang-Rifle, Screamer, Shirrac, Warrior Claws.",
       "created_at": "2026-09-05T23:12:06.131356+00:00",
       "owner": "Designer"
     }
