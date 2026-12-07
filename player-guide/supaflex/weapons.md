@@ -194,9 +194,7 @@ Master indexed weapons directory.
 | **Tentacle Glove (mso)** | Melee | 💪 4 | 8 | 💪 | 💪 | 6g |
 | **Thermite Grenades** | Hurled | 🏃 12 | None | 🏃 | 🏃 | 3g |
 | **Thorn Gauntlets** | Melee | 💪 8 | 16 | 💪 | 💪 | 3g |
-| **Throw** | Hurled | 🏃 4 | n/a | 🏃-1d | 🏃 | 0s |
-| **Throw Object** | Hurled | 🏃 4 | n/a | 🏃-1d | 🏃 | X |
-| **Throw Object (mso)** | Hurled | 🏃 4 | n/a | 🏃-1d | 🏃 | 0g |
+| **Throw Object** | Hurled | 🏃 4 | n/a | 🏃-1d | 🏃 | 0s |
 | **Throwing Axes** | Melee, Hurled | 💪 6, 🏃 6 | 12 | 💪, 🏃 | 💪, 🏃 | 1g |
 | **Throwing Knives (set)** | Hurled | 🏃 4 | n/a | 🏃 | 🏃 | 2g |
 | **Toothed Dagger** | Melee, Hurled | 💪 6, 🏃 6 | 12 | 💪, 🏃 | 💪, 🏃 | 2g |

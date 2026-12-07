@@ -25943,8 +25943,10 @@
       "action": "P",
       "usage": "2-Enc",
       "effect": "Rng Short; Atk 🏃 Dmg d🏃; 🏃^👁️ or target Blinded",
-      "belongs_to": "Weapon: Throw Object (mso)",
+      "belongs_to": "Weapon: Throw Object",
       "genres": [
+        "Medieval",
+        "Modern",
         "SciFi"
       ],
       "notes": "A snap-flung handful of gravel, dust, or debris strikes the eyes.",
@@ -27128,23 +27130,6 @@
       ],
       "notes": "High-yield EMP acoustic shock knocking organics unconscious.",
       "created_at": "2026-09-05T16:42:21.384766+00:00",
-      "tier": null,
-      "owner": "Designer"
-    },
-    {
-      "id": 671,
-      "name": "Heavy Stone Cast",
-      "action": "A",
-      "usage": "2-Enc",
-      "effect": "Rng Short; Atk 🏃 Dmg d🏃+3; 🏃^💪 or target Prone",
-      "belongs_to": "Weapon: Throw",
-      "genres": [
-        "Medieval",
-        "Modern",
-        "SciFi"
-      ],
-      "notes": "A well-weighted rock thrown with full body momentum topples foes.",
-      "created_at": "2026-10-01T01:45:45.620842+00:00",
       "tier": null,
       "owner": "Designer"
     },
@@ -33248,21 +33233,6 @@
       "owner": "Designer"
     },
     {
-      "id": 526,
-      "name": "Talon Snare & Reel",
-      "action": "A",
-      "usage": "1-Enc",
-      "effect": "Rng Short; Atk 🏃 Dmg d🏃 (Dmg is optional); 💪^💪 or target Restrained; pull target 2 sq",
-      "belongs_to": "Weapon: Taoon (mso)",
-      "genres": [
-        "SciFi"
-      ],
-      "notes": "Spring-loaded talons clamp shut on impact, allowing the wielder to snare and haul the target via retrieval cord.",
-      "created_at": "2026-09-05T23:12:36.368543+00:00",
-      "tier": null,
-      "owner": "Designer"
-    },
-    {
       "id": 572,
       "name": "Talon Snare & Reel",
       "action": "A",
@@ -33276,6 +33246,21 @@
       ],
       "notes": "Tethered cord lets the wielder reel in a snared victim.",
       "created_at": "2026-10-01T00:51:31.793349+00:00",
+      "tier": null,
+      "owner": "Designer"
+    },
+    {
+      "id": 526,
+      "name": "Talon Snare & Reel",
+      "action": "A",
+      "usage": "1-Enc",
+      "effect": "Rng Short; Atk 🏃 Dmg d🏃 (Dmg is optional); 💪^💪 or target Restrained; pull target 2 sq",
+      "belongs_to": "Weapon: Taoon (mso)",
+      "genres": [
+        "SciFi"
+      ],
+      "notes": "Spring-loaded talons clamp shut on impact, allowing the wielder to snare and haul the target via retrieval cord.",
+      "created_at": "2026-09-05T23:12:36.368543+00:00",
       "tier": null,
       "owner": "Designer"
     },
@@ -55278,8 +55263,8 @@
       "path": []
     },
     {
-      "id": 119,
-      "name": "Throw",
+      "id": 120,
+      "name": "Throw Object",
       "type": "Hurled",
       "requirement": "🏃 4",
       "max_block": "n/a",
@@ -55292,72 +55277,22 @@
         "Modern",
         "SciFi"
       ],
-      "notes": "Throw\nThis is every race's ability to pick up an good sized rock or steel ball, etc. and throw it.\nImprovise: If the object is not a good natural object to throw, then the Improvised weapons should be used.\nGood Thrown Items includes grenades, good sized rocks, and similar items, but does not include hurled weapons listed on the tech weapons table hereafter.",
-      "pic": "",
-      "domain": "Tech",
-      "belongs_to": null,
-      "owner": "Designer",
-      "sets": [
-        "Healer Weapons"
-      ],
-      "path": [
-        "Innate"
-      ]
-    },
-    {
-      "id": 120,
-      "name": "Throw Object",
-      "type": "Hurled",
-      "requirement": "🏃 4",
-      "max_block": "n/a",
-      "cost": "X",
-      "created_at": "2026-08-13T21:26:27.389133+00:00",
-      "atk": "🏃-1d",
-      "dmg": "🏃",
-      "genres": [
-        "Medieval",
-        "Modern",
-        "SciFi"
-      ],
-      "notes": "Throw Object is engineered with high-durability composite materials for reliable field operations.",
+      "notes": "Throw Object\nThis is every race's ability to pick up a good sized rock or steel ball, etc. and throw it.\nImprovise: If the object is not a good natural object to throw, then the Improvised weapons should be used.\nGood Thrown Items includes grenades, good sized rocks, and similar items, but does not include hurled weapons listed on the tech weapons table.",
       "pic": null,
       "domain": "Archaic",
       "belongs_to": null,
       "owner": "Designer",
       "sets": [
-        "Giant Weapons",
-        "Monk Weapons",
-        "Psychosomatic Weapons",
         "Cursed Spartan Weapons",
-        "Street Brawler Weapons",
-        "Shield Warrior Weapons",
-        "Goblin Weapons",
+        "Giant Weapons",
         "Gnome Weapons",
-        "Nelf Weapons"
-      ],
-      "path": [
-        "Innate"
-      ]
-    },
-    {
-      "id": 206,
-      "name": "Throw Object (mso)",
-      "type": "Hurled",
-      "requirement": "🏃 4",
-      "max_block": "n/a",
-      "cost": "0g",
-      "created_at": "2026-09-05T23:12:10.735521+00:00",
-      "atk": "🏃-1d",
-      "dmg": "🏃",
-      "genres": [
-        "SciFi"
-      ],
-      "notes": "Range: Short. The baseline ability of all humanoid species to pick up and hurl improvised objects, stones, debris, or unlisted gear across short distances. Does not apply to purpose-built technological thrown weapons.",
-      "pic": null,
-      "domain": "Archaic",
-      "belongs_to": null,
-      "owner": "Designer",
-      "sets": [
+        "Goblin Weapons",
+        "Healer Weapons",
+        "Monk Weapons",
+        "Nelf Weapons",
+        "Psychosomatic Weapons",
+        "Shield Warrior Weapons",
+        "Street Brawler Weapons",
         "Tech Ranged Weapons (mso)"
       ],
       "path": [
