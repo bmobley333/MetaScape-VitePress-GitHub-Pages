@@ -7,7 +7,7 @@ Master indexed skill sets and atomic skills directory.
 | Skill | Stat | Discipline | Skill Sets | Notes |
 | --- | --- | --- | --- | --- |
 | **Acrobatics** | 🏃 | Physical | Agility, Athletics |  |
-| **Acrobatics (mso)** | 🏃 | Physical | Athletic & Physical | Acrobatics is the ability to do jumps, flips, tumbles, feats of balance, etc. Successful acrobatics checks allow a character to cross hazardous terrain, dodge falling obstacles, and perform dramatic physical maneuvers. |
+| **Acrobatics (mso)** | 🏃 | Physical | Athletic & Physical | Encompasses leaps, flips, tumbles, and feats of balance, letting an agile mover cross treacherous footing, evade falling debris, and execute daring physical maneuvers. |
 | **All Repair Skills (mso)** | 👁️ | Tech | Engineer, Mechanic |  |
 | **Ambidexterity** | 🏃 | Martial | Spec Thief, Aetherblade Skills, Blade Saint Skills |  |
 | **Ambidexterity (mso)** | 🏃 | Martial | Martial Artist |  |
@@ -17,7 +17,7 @@ Master indexed skill sets and atomic skills directory.
 | **Artistry** | 👁️ | General | Elven Skills, Bard Skills |  |
 | **Assess Stonework** | 👁️ | General | Dungeoneering, Blackaxe Clan Skills, Geomancer Skills |  |
 | **Astrogation** | 👁️ | Tech | Ship Office Astrogation, Ship Office Helm |  |
-| **Astrogation (mso)** | 👁️ | Tech | Astrogator, Helm, Vessel Operations, Starborn Ranger Skills | Astrogation is the ability to plot the best, fastest and safest course through space. With astrogation a character is able to determine safe landing spots, orbital trajectories, etc., and use the skill to assist the helmsman. Simple planet-to-planet course plotting requires no roll; interstellar travel through unexplored space or wormholes requires challenging rolls. |
+| **Astrogation (mso)** | 👁️ | Tech | Astrogator, Helm, Vessel Operations, Starborn Ranger Skills | Covers plotting safe, efficient courses across space, calculating orbital trajectories, and identifying viable landing zones from familiar star lanes to uncharted wormholes. |
 | **Awareness** | 👁️ | General | Awareness, Iron Lotus Discipline, Streetwise, Streetwise Survival, Human Skills, Calemora Skills, Warrior Skills, Bulwark Discipline, Ranger Skills |  |
 | **Backstab** | 💪 | General | Assassin |  |
 | **Balance** | 🏃 | Tech | Agility, Ship Office Engineering |  |
@@ -31,17 +31,17 @@ Master indexed skill sets and atomic skills directory.
 | **Catch Object (mso)** | 🏃 | Tech | Engineer, Mechanic |  |
 | **Charm** | 👁️ | General | Diplomacy, Fairy Skills, Nelf Skills, Nymph Skills, Misdirection Skills, Glamour Discipline |  |
 | **Climbing** | 🏃 | Physical | Agility, Athletics, Dungeoneering, Mountaineering, Scout, Spec Spy, Spec Survivalist, Spec Thief, Thievery, Thievery🎓 |  |
-| **Climbing (mso)** | 🏃 | Physical | Athletic & Physical, Spy, Survivalist | This skill enables the character to climb sheer or precarious surfaces which would normally be too difficult to climb. The GM assesses a difficulty rating based on the surface; a successful check completes the climb, while a failure indicates a fall. |
+| **Climbing (mso)** | 🏃 | Physical | Athletic & Physical, Spy, Survivalist | Represents the technique and balance required to scale sheer walls, rocky crags, and precarious vertical surfaces where ordinary footing fails. |
 | **Cloak** | 👁️ | Martial | Ship Office Tactical, Ship Office Tech |  |
-| **Cloak (mso)** | 👁️ | Martial | Tactical | Cloak allows a character to operate a cloaking device. Without this skill activating a cloaking device is a related Tech roll. Under normal conditions, individuals skilled at cloak need not make a die roll to activate it. Only in special circumstances will the GM assess a Dif. When a cloaked vessel is scanned, characters with this skill may combine(cat) their rating with the cloak’s rating if they are manning the cloaking device. |
+| **Cloak (mso)** | 👁️ | Martial | Tactical | Specialized starship stealth engineering for engaging and tuning a vessel's cloaking field, minimizing energy bleed and sensor signatures when evading hostile sweeps. |
 | **Common Sense** | 👁️ | Universal | Ship Office Medic, Ship Office Scientist |  |
 | **Common Sense (mso)** | 👁️ | Universal | Captain, Medic, Scientist, Anthropos Skills |  |
 | **Community Lore** | 👁️ | General | Halfling Skills |  |
 | **Computer** | 👁️ | Tech | Ship Office Astrogation, Ship Office Communications, Ship Office Medic, Ship Office Programmer, Ship Office Scientist, Ship Office Tech, Spec Spy |  |
-| **Computer (mso)** | 👁️ | Tech | Anthropos Skills, Medic, Programmer, Scientist, Tech | This skill allows a character to operate most computers. It also allows a character to track down programming errors, glitches, etc., and to fix them. Normal operations require no roll; hacking or custom programming require specialized checks or the related enhancements. |
+| **Computer (mso)** | 👁️ | Tech | Anthropos Skills, Medic, Programmer, Scientist, Tech | Fluency with terminals, operating systems, and software diagnostics, enabling an operator to run complex systems smoothly and trace stubborn code glitches or data corruption. |
 | **Comtech** | 👁️ | Universal | Ship Office Captain, Ship Office Communications, Ship Office Programmer, Ship Office Tech |  |
-| **Comtech (mso)** | 👁️ | Universal | Captain, Communications, Programmer, Tech | Comtechs are skilled with the use of intership communication devices. They may open and close communications and maintain communication links under difficult circumstances. If communications are being jammed, a roll must be made to break through before any additional communications function may be used. |
-| **Concealment (mso)** | 👁️ | Covert | Spy, Thief & Covert Operations, Shanask Skills | This is the ability to conceal oneself or an item from others’ view. Concealment is rolled vs potential onlooker’s Awa. Unenhanced, a concealed character may only move one square per round without automatically being detected. |
+| **Comtech (mso)** | 👁️ | Universal | Captain, Communications, Programmer, Tech | Expertise in ship-to-ship and long-range tactical communications arrays, keeping vital hails and data links open even across hostile interference and active signal jamming. |
+| **Concealment (mso)** | 👁️ | Covert | Spy, Thief & Covert Operations, Shanask Skills | The craft of masking oneself or stashing gear out of sight using shadow, cover, and careful stillness to slip past watchful eyes. |
 | **Cooking** | 👁️ | General | Halfling Skills |  |
 | **Counter Security** | 👁️ | Tech | Ship Office Programmer, Ship Office Tech, Spec Spy, Spec Thief |  |
 | **Counter Security (mso)** | 👁️ | Tech | Programmer, Spy, Tech | This skill enables a character to break through most forms of security devices and measures. This includes picking old world mechanical locks, jury rigging electronic doors, breaking security codes, and otherwise gaining entry to secured areas. |
@@ -51,24 +51,24 @@ Master indexed skill sets and atomic skills directory.
 | **Cure Poison** | 👁️ | General | Healing Arts, Medicine, Verdant Sentinel Skills |  |
 | **CyberTech (mso)** | 👁️ | CyberTech | Cyber Warrior Skills, Occult-Tech Discipline |  |
 | **Damage Control** | 💪 | Tech | Ship Office Engineering, Ship Office Tactical, Vehicle Driver, Inferno Vanguard Skills |  |
-| **Damage Control (mso)** | 💪 | Tech | Engineer, Tactical | This skill enables characters to prevent system failure on board vehicles and ships which have taken critical damage, as described in RB, combat, vehicle, system failure. The roll is combined(cat) with the ship’s damage control rating (if any). This skill has virtually no other use (i.e., it is not a repair skill by itself). |
+| **Damage Control (mso)** | 💪 | Tech | Engineer, Tactical | Emergency engineering triage aboard crippled ships and vehicles—rerouting overloaded conduits, sealing breaches, and stabilizing failing subsystems under fire rather than performing full dockyard repairs. |
 | **Danger Sense** | 👁️ | Tech | Guard Skills, Mountaineering, Ship Office Tactical, Spec Spy, Spec Survivalist, Spec Thief, Psionic Sentinel Skills |  |
 | **Danger Sense (mso)** | 👁️ | Tech | Fighter Pilot, Spy, Survivalist, Tactical, Dracan Skills, Kryll Skills, Shanask Skills, Bio-Gunner Skills, Cyber Warrior Skills, Marine Skills, Mutak Skills, Occult-Tech Discipline, DHA Assault Discipline |  |
-| **Demolitions (mso)** | 👁️ | Tech | Martial, Tactical, Dragon Skills, Marine Skills, DHA Assault Discipline | Demolitions is the skill of being able to set explosive charges so they will detonate in a desired fashion. Note this is not a combat skill and may not be used when throwing grenades or other explosives at opponents. When explosive damage is rolled, it is combined(cat) with this skill. |
+| **Demolitions (mso)** | 👁️ | Tech | Martial, Tactical, Dragon Skills, Marine Skills, DHA Assault Discipline | Technical mastery of rigging and timing explosive charges to breach structures or clear obstacles in a controlled blast, distinct from hurling grenades in a firefight. |
 | **Detect Enchantments** | ✨ | General | Arcana, Fairy Skills, Bloodmarked Skills, Aetherblade Skills, Lifestealer Skills, Sun-Devoted Skills, Elemental Discipline, Void Magic Skills |  |
 | **Detect Lie** | 👁️ | Tech | Awareness, Ship Office Communications, Spec Spy, Spec Thief, Psionics Skills |  |
-| **Detect Lie (mso)** | 👁️ | Tech | Communications, Spy, Shanask Skills, Occult-Tech Discipline | This skill allows a character to determine whether an individual is telling the truth. Note that, as this is an intuitive skill, the PC will only have a 'gut feeling' whether the individual is telling the truth or not. Lie detection is rolled vs the subject's Int. If the roll fails, the GM may misinform the player. |
+| **Detect Lie (mso)** | 👁️ | Tech | Communications, Spy, Shanask Skills, Occult-Tech Discipline | Keen reading of micro-expressions, vocal tension, and subtle tells that gives an intuitive gut sense of whether a speaker is being honest or spinning deception. |
 | **Detect Metal** | 👁️ | General | Magnetism, Gnome Gadgeteer Skills, Magnetic Discipline |  |
 | **Detect/Remove Traps** | 🏃 | Covert | Dungeoneering, Goblin Skills, Scout, Thievery, Thievery🎓, Gnome Gadgeteer Skills |  |
 | **Direction Sense** | 👁️ | General | Dungeoneering, Blackaxe Clan Skills, Ranger Skills, Geomancer Skills |  |
 | **Disguise** | 👁️ | Covert | Rogue, Spec Spy, Spec Thief, Nymph Skills, Shadow Kill Skills |  |
-| **Disguise (mso)** | 👁️ | Covert | Spy | Characters with disguise can make themselves look different, hiding their own appearance. This skill requires the use of props: makeup, clothing, brushes, even dirt. The skill roll is combined(cat) with the prop's rating (such as a disguise kit). Disguise attempts are rolled vs the Awa of any observer. |
+| **Disguise (mso)** | 👁️ | Covert | Spy | The art of altering face, posture, and silhouette using makeup, prosthetics, wardrobe, or even scavenged grime to pass unrecognized under close scrutiny. |
 | **Dominate** | 🫀 | Universal | Ship Office Captain |  |
-| **Dominate (mso)** | 🫀 | Universal | Captain, Dracan Skills, Shanask Skills, Mensi Skills | This skill enables PCs to force NPCs to do their bidding through sheer Will Power (fear in most cases). When attempting to dominate, the PC rolls their skill vs the opponent’s WP. If the roll succeeds, the NPC is compelled to follow the PC’s instructions. This skill should never be used upon a fellow PC. |
+| **Dominate (mso)** | 🫀 | Universal | Captain, Dracan Skills, Shanask Skills, Mensi Skills | Overwhelming force of personality and sheer intimidation that bends weaker minds to obey your commands through dread and commanding presence. |
 | **Drive Vehicle** | 🏃 | Tech | Ship Office Helm, Vehicle Driver |  |
-| **Drive Vehicle (mso)** | 🏃 | Tech | Helm | This skill allows a character to drive any planetary vehicle, except for craft purely designed for flying. This includes transports, armored vehicles, hyperbikes, etc. Normal driving requires no roll; driving in rugged terrain, during a high speed chase, or in severe storms requires a skill roll. |
+| **Drive Vehicle (mso)** | 🏃 | Tech | Helm | Hands-on command of ground and surface vehicles—from heavy transports and armored crawlers to sleek hyperbikes—keeping control across punishing terrain, high-speed pursuits, and violent storms. |
 | **Empathy** | 👁️ | Tech | Mental Discipline, Ship Office Communications, Ship Office Medic, Bloodmarked Skills, Restoration Discipline, Psionics Skills |  |
-| **Empathy (mso)** | 👁️ | Tech | Communications, Medic, Occult-Tech Discipline | This skill borders upon the psionic realm. Empathy allows characters to sense others’ moods — sad, angry, happy, depressed, etc. Characters make a skill roll vs the opponent’s WP to determine their emotional state. Highly reserved races like the Calemora impose a -3 penalty to the check. |
+| **Empathy (mso)** | 👁️ | Tech | Communications, Medic, Occult-Tech Discipline | A heightened intuition bordering on the psionic that lets a character sense the unspoken emotional currents—sorrow, rage, joy, or dread—of others, though stoic species like the Calemora remain notoriously hard to read. |
 | **Enhanced Hearing** | 👁️ | Tech | Ship Office Communications, Spec Spy, Spec Thief, Shadow Kill Skills |  |
 | **Enhanced Hearing (mso)** | 👁️ | Tech | Communications, Spy, Starborn Ranger Skills, Cyber Warrior Skills, Mensi Skills |  |
 | **Enhanced Touch** | 👁️ | Tech | Ship Office Engineering, Ship Office Medic |  |
@@ -78,20 +78,20 @@ Master indexed skill sets and atomic skills directory.
 | **Expert Runner** | 🏃 | Covert | Spec Spy, Spec Thief, Shadow Kill Skills |  |
 | **Expert Runner (mso)** | 🏃 | Covert | Spy |  |
 | **Falling** | ✨ | Physical | Agility, Magnetism, Mountaineering, Spec Survivalist, Magnetic Discipline, Psychosomatics Skills |  |
-| **Falling (mso)** | ✨ | Physical | Survivalist | Falling skill allows a character to fall a number of feet equal to his skill roll without damage. A skill roll of 20, for example, would enable a character to fall 4 sq without injury. If the fall exceeds the skill roll, the falling damage is reduced by the amount of the roll. In any event the typical AR check is still allowed. |
+| **Falling (mso)** | ✨ | Physical | Survivalist | Acrobatic body control—tucking into shoulder rolls, loosening joints, and dispersing kinetic impact—to survive steep drops and hard landings with minimal injury. |
 | **Fast Talk** | 👁️ | Tech | Diplomacy, Mercantile, Ship Office Communications, Spec Spy, Spec Thief, Nelf Skills, Misdirection Skills |  |
-| **Fast Talk (mso)** | 👁️ | Tech | Communications, Spy, Mensi Skills | This skill enables a character to persuade another to his or her point of view. It may be used while bartering with a merchant, while attempting to get past officious guards, when dealing with troublesome planetary officials, etc. Fast talk rolls are made against an opponent’s Int. |
+| **Fast Talk (mso)** | 👁️ | Tech | Communications, Spy, Mensi Skills | Rapid, silver-tongued persuasion used to sway skeptical merchants, talk past officious guards, or smooth over trouble with rigid planetary bureaucrats before they think to object. |
 | **Fearless (mso)** | 👁️ | Tech | Fighter Pilot, Tactical, Dracan Skills, Bio-Gunner Skills, Bio-Warrior Skills, Cyber Warrior Skills, Dragon Skills |  |
 | **Feats Of Strength** | 💪 | General | Athletics, Saurian Skills, Calemora Skills, Cursed Spartan Skills, Bulwark Discipline, Bloodfang Berserker Skills, Inferno Vanguard Skills, Geomancer Skills, Giant Skills, Psychosomatics Skills, Destron Skills |  |
-| **First Aid (mso)** | 👁️ | Medical | Medic, Scientist, Survivalist, Bio Engineer Skills | First aid allows a character to heal damage to an injured individual. This skill restores a number of points equal to a single skill roll at -3, and it can only be used once per character after combat. It may also be used once every eight hours without penalty if the patient is under first aid care. It can also be used to stop Vitality drain by beating a difficulty of 5x the critical damage. |
+| **First Aid (mso)** | 👁️ | Medical | Medic, Scientist, Survivalist, Bio Engineer Skills | Covers immediate battlefield triage—binding wounds, stabilizing trauma, and tending injured allies during recovery after a skirmish. |
 | **Fishing** | 🏃 | General | Sailing, Scout |  |
 | **Fletching** | 💪 | General | Elven Skills, Ranger Skills |  |
 | **Forage** | 🏃 | General | Scout, Verdant Sentinel Skills |  |
 | **Forest Lore** | 👁️ | General | Elven Skills, Nelf Skills, Ranger Skills, Verdant Sentinel Skills |  |
 | **Gambling** | 👁️ | General | Mercantile, Rogue, Spec Thief, Bard Skills |  |
-| **Gambling (mso)** | 🫀 | General | Social, Covert, Anthropos Skills | Gambling allows a character to have better odds than others when playing games of chance. If the game involves rolling dice or using cards in reality, the player gets to roll twice or draw extra cards. Otherwise, the roll is combined(cat) with this skill. Grants +3 to straight Luck checks during games. |
+| **Gambling (mso)** | 🫀 | General | Social, Covert, Anthropos Skills | Sharp instincts for odds, tells, and calculated risk at the gaming table, giving a seasoned player an edge in dice, cards, and high-stakes wagers. |
 | **General Knowledge** | 👁️ | Medical | Ship Office Medic, Ship Office Scientist |  |
-| **General Knowledge (mso)** | 👁️ | Medical | Medic, Anthropos Skills, Bio Engineer Skills | This skill represents broad knowledge and understanding. The skill can be used if the player wishes to determine if his character knows something. Also, if everyone is allowed to make an 👁️ check on a knowledge based subject, this character should make the roll combined(cat) with this skill. |
+| **General Knowledge (mso)** | 👁️ | Medical | Medic, Anthropos Skills, Bio Engineer Skills | A wide-ranging mental library of history, culture, trivia, and practical lore, letting a well-read character recall obscure facts and connect unfamiliar concepts across countless worlds. |
 | **Guard Drills** | 🏃 | General | Martial Prowess |  |
 | **Gunnery** | 👁️ | Martial | Ship Office Fighter Pilot, Ship Office Helm, Ship Office Tactical, Vehicle Driver |  |
 | **Healing Arts** | 👁️ | Medical | Healing Arts, Iron Lotus Discipline, Medicine, Ship Office Medic, Ship Office Scientist, Spec Survivalist, Sun-Devoted Skills |  |
@@ -109,7 +109,7 @@ Master indexed skill sets and atomic skills directory.
 | **Infiltration (mso)** | 👁️ | Covert | Thief & Covert Operations |  |
 | **Inspiration** | 👁️ | General | Bardic, Intimidation & Presence, Human Skills, Sun-Devoted Skills, Glamour Discipline |  |
 | **Interrogate** | 🫀 | Covert | Guard Skills, Ship Office Tactical, Spec Spy |  |
-| **Interrogate (mso)** | 🫀 | Covert | Spy, Tactical, Dracan Skills, Dragon Skills, Marine Skills, Mensi Skills, Occult-Tech Discipline, DHA Assault Discipline | Interrogate allows a character to extract information from an individual through selective use of psychology, threats, etc. This skill need not involve actual violence (indeed, violence is often counterproductive). Interrogate rolls are made against the subject’s WP. |
+| **Interrogate (mso)** | 🫀 | Covert | Spy, Tactical, Dracan Skills, Dragon Skills, Marine Skills, Mensi Skills, Occult-Tech Discipline, DHA Assault Discipline | Calculated psychological pressure, sharp questioning, and subtle intimidation used to pry guarded truths from reluctant subjects without resorting to crude, counterproductive brutality. |
 | **Interrogation (mso)** | 🫀 | Covert | Thief & Covert Operations |  |
 | **Intimidation** | 🫀 | General | Diplomacy, Guard Skills, Intimidation & Presence, Orc Skills, Saurian Skills, Bloodfang Berserker Skills, Punk Skills, Giant Skills |  |
 | **Invention** | 👁️ | General | Gnomish Skills |  |
@@ -121,22 +121,22 @@ Master indexed skill sets and atomic skills directory.
 | **Light Sleeper** | 👁️ | Covert | Spec Spy, Spec Thief, Shadow Kill Skills |  |
 | **Light Sleeper (mso)** | 👁️ | Covert | Spy, Mensi Skills |  |
 | **Lore** | 👁️ | General | Scholar, Bloodmarked Skills, Bard Skills |  |
-| **Medtech (mso)** | 👁️ | Medical | Medic, Kryll Skills, Bio Engineer Skills, Bio-Gunner Skills, Bio-Warrior Skills | Medtech is a medical skill which enables characters to heal serious wounds, set complex fractures, perform surgery, etc. Medtechs may heal damage to characters once after each combat in which the patient received damage. Rolls on other races suffer a -3 penalty unless the Alien Medtech enhancement is taken. Curing blindness, deafness, disease, and poison are related rolls at -3. |
+| **Medtech (mso)** | 👁️ | Medical | Medic, Kryll Skills, Bio Engineer Skills, Bio-Gunner Skills, Bio-Warrior Skills | Advanced medical practice for treating severe trauma, setting complex fractures, performing surgery, and countering blindness, deafness, disease, and poison across diverse species. |
 | **Metal Manipulation** | 💪 | General | Magnetism, Magnetic Discipline |  |
 | **Mining** | 💪 | General | Dwarven Skills, Geomancer Skills |  |
 | **Mix** | 👁️ | General | Alchemy |  |
 | **Mountaineering** | 🏃 | General | Iron Lotus Discipline, Ranger Skills |  |
-| **Navigate (mso)** | 👁️ | Tech | Astrogator, Starborn Ranger Skills | This skill governs the ability to plot planet surface courses. Navigation difficulty is based upon a character’s familiarity with the planet in question, and the ruggedness of terrain. A vehicle driver may combine(cat) his skill with the navigator's when making drive checks. |
+| **Navigate (mso)** | 👁️ | Tech | Astrogator, Starborn Ranger Skills | Governs charting overland and planetary surface routes across familiar roads or rugged, uncharted terrain, guiding drivers and travelers safely to their destination. |
 | **Navigation** | 👁️ | Tech | Mountaineering, Sailing, Ship Office Astrogation, Urban Survival, Urban Survival🎓, Vehicle Driver, Ranger Skills |  |
 | **Negotiation** | 👁️ | General | Diplomacy, Mercantile |  |
-| **Nish** | 🏃 | General | Agility, Athletics | Short of Initiative. Nish is the per Rnd action order for characters and GM ran monsters and NPCs |
+| **Nish** | 🏃 | General | Agility, Athletics | Short for Initiative, reflecting quickness of reflex and tactical readiness when determining who acts first in an encounter. |
 | **Parkour** | 🏃 | Physical | Aetherblade Skills, Punk Skills |  |
 | **Performance** | 👁️ | General | Bardic, Glamour Discipline |  |
 | **Persuasion** | 👁️ | General | Bardic, Diplomacy, Glamour Discipline |  |
 | **Pick Locks** | 🏃 | General | Thievery, Thievery🎓, Gnome Gadgeteer Skills, Pixie Skills |  |
 | **Pickpockets** | 🏃 | Covert | Rogue, Thievery, Thievery🎓, Goblin Scrapper Skills |  |
-| **Pilot Small Craft (mso)** | 🏃 | Tech | Fighter Pilot | This skill enables the user to pilot small, one- or two-person air- and spacecraft, including military fighters, bombers and civilian craft. If such craft is armed, the pilot can also fire forward-firing weapons as a related roll. In combat, the pilot can use this skill to exceed a craft's normal operating limitations. |
-| **Pilot Starship (mso)** | 🏃 | Tech | Astrogator, Helm, Vessel Operations | These pilots are skilled in flying starships at sublight speeds. This is a complex and dangerous job, for it often involves negotiating hazardous asteroid fields, flying into wormholes (Dif 10-30), and evading enemy fire. Landings in large vessels are exceptionally difficult (Dif 20+). |
+| **Pilot Small Craft (mso)** | 🏃 | Tech | Fighter Pilot | Training to fly nimble one- or two-seat atmospheric and space craft—from civilian shuttles to military fighters and bombers—pushing agile thrusters and nose-mounted armaments under pressure. |
+| **Pilot Starship (mso)** | 🏃 | Tech | Astrogator, Helm, Vessel Operations | Expertise in helming full-sized starships at sublight speeds—threading dense asteroid fields, braving volatile wormholes, evading hostile fire, and setting massive hulls down safely. |
 | **Poison Use** | 👁️ | General | Assassin, Assassination, Assassination🎓 |  |
 | **Politics** | 👁️ | General | Scholar |  |
 | **Potion Administration** | ✨ | General | Alchemy, Restoration Discipline |  |
@@ -144,23 +144,23 @@ Master indexed skill sets and atomic skills directory.
 | **Psionic Lore (mso)** | 👁️ | Psionics | Psionics Skills, Psionic Sentinel Skills |  |
 | **Psychosomatic Lore (mso)** | 👁️ | Somatics | Calemora Skills, Psychosomatics Skills |  |
 | **Raise Shields** | 💪 | Tech | Ship Office Fighter Pilot, Ship Office Helm, Ship Office Tactical, Ship Office Tech |  |
-| **Raise Shields (mso)** | 💪 | Tech | Fighter Pilot, Helm, Tactical, Tech | This skill simply allows an individual to operate a ship or vehicle’s shields. Raising shields under normal conditions does not require a skill roll. In battle or during severe cosmic turbulence, a roll may be required. Directly manipulating shields allows the character to combine(cat) their rating with the shield's AR. |
+| **Raise Shields (mso)** | 💪 | Tech | Fighter Pilot, Helm, Tactical, Tech | Bridge and cockpit proficiency in energizing, angling, and modulating a vessel's defensive shields, keeping protective barriers steady even amidst firefight or severe cosmic turbulence. |
 | **Read Intent** | 👁️ | General | Awareness, Intimidation & Presence, Bulwark Discipline, Aetherblade Skills, Inner Peace Discipline, Misdirection Skills, Psionics Skills, Glamour Discipline |  |
 | **Religion** | 👁️ | General | Scholar, Bloodmarked Skills, Cursed Spartan Skills, Sun-Devoted Skills |  |
 | **Repair Armor (mso)** | 👁️ | Tech | Engineer, Mechanic, Destron Skills | Repair armor allows a character to fix personal armor such as flack jacket, marine armor, destron armor, shields, etc. Common repairs include fixing physical damage, power armor short circuits, etc. This skill does not apply to cyber armor or ship/vehicle hull armor. |
 | **Repair Armor/Weapons** | 💪 | Martial | Crafting, Guard Skills, Ship Office Engineering, Ship Office Tactical, Inferno Vanguard Skills, Blade Saint Skills |  |
-| **Repair ATM (mso)** | 👁️ | Tech | Engineer, Tech | Repair ATM is the skill of repairing ATMs such as drones, androids, walkers and all similar guild robots. Other unique ATMs, such as imperial cybertanks, may also be repaired as a related roll. One roll at -3 is allowed immediately after combat to repair damage points equal to the check result. |
+| **Repair ATM (mso)** | 👁️ | Tech | Engineer, Tech | Technical know-how for servicing autonomous tech machines—drones, androids, walkers, guild robots, and heavy automated units like cybertanks—by diagnosing damaged servos and control cores. |
 | **Repair ATM/Cyber** | 💪 | Tech | Ship Office Engineering, Inferno Vanguard Skills |  |
 | **Repair Computer** | 💪 | Tech | Ship Office Programmer |  |
-| **Repair Cybernetics (mso)** | 👁️ | Tech | Medic, Engineer, Dracan Skills | This skill represents the ability to analyze and repair cybernetic implants. The GM assigns a Dif; success indicates the repair is complete. If the implant is not removable, on the patient's external surface, or otherwise exposed (through cyber-surgery), the repair cannot be made. Cybertank repairs are made at -3. |
-| **Repair Equipment (mso)** | 👁️ | Tech | Engineer, Mechanic | This skill represents the ability to operate, analyze, and repair equipment items. It can be combined(cat) with tools. It does not apply to ship/vehicle systems, ATMs, ship/vehicle/ATM damage, weapons, armor, or cybernetics. |
+| **Repair Cybernetics (mso)** | 👁️ | Tech | Medic, Engineer, Dracan Skills | Specialized skill in diagnosing and mending cybernetic implants, provided the damaged hardware is removable, surface-mounted, or already exposed for maintenance. |
+| **Repair Equipment (mso)** | 👁️ | Tech | Engineer, Mechanic | Covers operating, troubleshooting, and repairing general field gear and specialized tools, excluding vehicles, starships, ATMs, weapons, armor, and cybernetics. |
 | **Repair Gear** | 💪 | Tech | Dwarven Skills, Engineering & Siegecraft, Gnomish Skills, Ship Office Scientist, Siegecraft, Goblin Scrapper Skills, Magnetic Discipline |  |
-| **Repair Hull (mso)** | 👁️ | Tech | Engineer | This skill allows characters to repair general damage to a ship or vehicle, including doors, cargo bays, and outer armor plating. It does not allow a character to fix ship systems. Repairs during combat require rolling at -3, fixing a number of Hull Points equal to the result. |
+| **Repair Hull (mso)** | 👁️ | Tech | Engineer | Practical bodywork and structural patching for starship and vehicle exteriors—mending hatches, cargo bays, and outer armor plating without touching internal systems. |
 | **Repair Station** | 💪 | Tech | Ship Office Astrogation, Ship Office Captain, Ship Office Communications, Ship Office Fighter Pilot, Ship Office Helm, Ship Office Medic, Ship Office Tech |  |
-| **Repair System (mso)** | 👁️ | Tech | Astrogator, Captain, Communications, Engineer, Fighter Pilot, Helm, Medic, Programmer, Scientist, Tactical, Tech | This skill enables a character to make repairs on any one ship or vehicle station/system (e.g. computer, science station, scanners, engines, communications, helm, tactical, or medical). Additional systems require the 'Additional System' enhancement. |
-| **Repair Weapon (mso)** | 👁️ | Martial | Archer, Pistolier, Blaster Expert, Carbinier, Pulse Laser Expert, Rifle Expert, Starborn Ranger Skills, Bio-Gunner Skills | Repair weapon allows a character to fix personal weapons such as swords, pistols, cannons, etc. Common repairs include fixing jams, short circuits, and power pack malfunctions. Heavier weapons, including vehicle- and ship-class weapons, are related rolls. Does not apply to cybernetic weapons. |
+| **Repair System (mso)** | 👁️ | Tech | Astrogator, Captain, Communications, Engineer, Fighter Pilot, Helm, Medic, Programmer, Scientist, Tactical, Tech | Technical mastery of restoring a specialized ship or vehicle subsystem—such as computers, science arrays, scanners, engines, comms, helm, tactical, or medical bays. |
+| **Repair Weapon (mso)** | 👁️ | Martial | Archer, Pistolier, Blaster Expert, Carbinier, Pulse Laser Expert, Rifle Expert, Starborn Ranger Skills, Bio-Gunner Skills | Covers clearing jams, rewiring short circuits, and mending power packs or blades on personal weapons, with heavier vehicle and starship armaments presenting a steeper challenge; excludes cybernetic weapons. |
 | **Resist Charm** | ✨ | General | Elven Skills, Fairy Skills, Bloodmarked Skills, Nymph Skills, Inner Peace Discipline, Bard Skills, Psionic Sentinel Skills, Glamour Discipline |  |
-| **Resist Death** | 🫀 | General |  | Defying mortal trauma and death checks at 0 Vitality or below (🫀^-Vit+5). At Vit 0 the check is 🫀^5; at Vit -8 it is 🫀^13. |
+| **Resist Death** | 🫀 | General |  | Grit and sheer physiological resilience that allows a critically wounded survivor to cling to life when pushed to the brink of mortal trauma. |
 | **Resist Disease** | 🫀 | Medical | Goblin Skills, Ship Office Medic, Saurian Skills, Lifestealer Skills, Inner Peace Discipline, Restoration Discipline, Psychosomatics Skills |  |
 | **Resist Disease (mso)** | 🫀 | Medical | Medic, Bio Engineer Skills, Bio-Warrior Skills, Mutak Skills |  |
 | **Resist Illusions** | 👁️ | General | Gnomish Skills, Fairy Skills, Misdirection Skills, Void Magic Skills, Psionic Sentinel Skills, Pixie Skills |  |
@@ -168,20 +168,20 @@ Master indexed skill sets and atomic skills directory.
 | **Resist Pain/Fear** | 🫀 | General | Halfling Skills, Iron Lotus Discipline, Ship Office Fighter Pilot, Ship Office Tactical, Blackaxe Clan Skills, Calemora Skills, Warrior Skills, Cursed Spartan Skills, Bulwark Discipline, Bloodfang Berserker Skills, Inferno Vanguard Skills, Lifestealer Skills, Punk Skills, Blade Saint Skills, Restoration Discipline, Sun-Devoted Skills, Psionic Sentinel Skills, Giant Skills, Psychosomatics Skills, Destron Skills, Dragon Skills |  |
 | **Resist Poison** | 🫀 | Covert | Dwarven Skills, Spec Spy, Spec Thief, Saurian Skills, Lifestealer Skills, Inner Peace Discipline, Shadow Kill Skills, Restoration Discipline, Verdant Sentinel Skills |  |
 | **Resist Poison (mso)** | 🫀 | Covert | Spy, Bio-Warrior Skills, Mutak Skills |  |
-| **Resist Unconsciousness** | 🫀 | General |  | Remaining conscious at 0 Vitality or below (🫀^-Vit+10). At Vit 0 the check is 🫀^10; at Vit -8 it is 🫀^18. |
+| **Resist Unconsciousness** | 🫀 | General |  | Pure grit and stubborn endurance that keeps mind and body fighting past the brink of collapse, holding darkness at bay even under grievous wounds. |
 | **Resist Weather** | 🫀 | General | Druidic, Mountaineering, Orc Skills, Survival, Inferno Vanguard Skills, Sun-Devoted Skills, Elemental Discipline |  |
 | **Riding** | 🏃 | General | Husbandry, Human Skills |  |
 | **Rune-Engraving** | ✨ | Physical | Engineering & Siegecraft, Siegecraft |  |
 | **Running (mso)** | 🏃 | Physical | Athletic & Physical, DHA Assault Discipline |  |
 | **Sailing** | 👁️ | General | Sailing |  |
-| **Scanners (mso)** | 👁️ | Tech | Astrogator, Communications, Medic, Programmer, Scientist, Starborn Ranger Skills, Tactical, Tech, Vessel Operations | This skill allows an individual to operate all types of scanners. Any use of scanners requires a skill roll. The operator asks the GM a single, precise yes/no question. If scanners are being jammed, the operator must first roll to break through the jamming before scanning. |
+| **Scanners (mso)** | 👁️ | Tech | Astrogator, Communications, Medic, Programmer, Scientist, Starborn Ranger Skills, Tactical, Tech, Vessel Operations | Skill in actively sweeping surroundings with handheld or shipboard scanners to isolate specific readings, even when cutting through electronic jamming. |
 | **Scanners/Sensors** | 👁️ | General | Ship Office Astrogation, Ship Office Communications, Ship Office Fighter Pilot, Ship Office Helm, Ship Office Medic, Ship Office Programmer, Ship Office Scientist, Ship Office Tactical, Ship Office Tech |  |
 | **Scavenging** | 👁️ | General | Goblin Skills, Punk Skills |  |
 | **Security Systems (mso)** | 👁️ | Covert | Thief & Covert Operations |  |
-| **Sensors (mso)** | 👁️ | Tech | Astrogator, Fighter Pilot, Helm, Programmer, Scientist, Starborn Ranger Skills, Tactical, Tech | This skill enables a character to use all types of sensors. Unlike scanners, sensors are preset to detect some phenomenon or condition and alert the crew automatically. The GM has the player roll when the parameters of the sensor setting have occurred in the vicinity. |
+| **Sensors (mso)** | 👁️ | Tech | Astrogator, Fighter Pilot, Helm, Programmer, Scientist, Starborn Ranger Skills, Tactical, Tech | Covers calibrating and interpreting passive sensor arrays, which stay tuned to specific phenomena or signatures and alert the crew whenever those thresholds cross nearby. |
 | **Shields (mso)** | 👁️ | Tech | Vessel Operations |  |
-| **Ship Gunner (mso)** | 👁️ | Tech | Fighter Pilot, Helm, Tactical | Gunners may shoot all fixed position guns on board a ship. A gunner’s attack roll is equal to his or her skill rating combined(cat) with the ship’s Atk rating. Damage is equal to the ship’s Dmg rating. Due to slightly different controls, firing vehicle guns with this skill is a related roll. |
-| **Ship Power (mso)** | 👁️ | Tech | Captain, Engineer, Fighter Pilot, Helm, Vessel Operations | Powering up a ship requires a Tech roll vs the ship's rating; those with this skill can power up any familiar type of ship automatically. This skill also governs the redirection and transfer of power from one system to another (e.g. engines to shields, increasing AR but lowering MR). |
+| **Ship Gunner (mso)** | 👁️ | Tech | Fighter Pilot, Helm, Tactical | Governs aiming and firing fixed-position starship batteries and turreted ordnance, translating sensor locks into devastating broadsides across the void. |
+| **Ship Power (mso)** | 👁️ | Tech | Captain, Engineer, Fighter Pilot, Helm, Vessel Operations | Mastery of starship reactor startup and engineering distribution, letting a crew member bring familiar vessels online smoothly and shunt power between engines, shields, and critical systems. |
 | **Siege Weaponry** | 👁️ | Martial | Engineering & Siegecraft, Siegecraft, Blackaxe Clan Skills, Destron Skills |  |
 | **Social Status** | 👁️ | Universal | Ship Office Captain, Ship Office Medic |  |
 | **Social Status (mso)** | 👁️ | Universal | Captain, Medic, Anthropos Skills |  |
@@ -189,34 +189,34 @@ Master indexed skill sets and atomic skills directory.
 | **Sorce Lore (mso)** | 👁️ | Void Magic | Void Magic Skills |  |
 | **Starship Piloting** | 🏃 | Tech | Ship Office Astrogation, Ship Office Fighter Pilot, Ship Office Helm |  |
 | **Stealth** | 🏃 | Covert | Elven Skills, Goblin Skills, Halfling Skills, Rogue, Scout, Spec Spy, Spec Thief, Thievery, Thievery🎓, Nelf Skills, Nymph Skills, Pixie Skills |  |
-| **Stealth (mso)** | 🏃 | Covert | Spy, Thief & Covert Operations, Shanask Skills | This skill allows a character to move without making a sound. Under conditions where other characters make 🏃 check, the stealth character combines(cat) stealth with Dex. If related 🏃 check are required, the character checks straight stealth. Works on nearly any terrain. |
+| **Stealth (mso)** | 🏃 | Covert | Spy, Thief & Covert Operations, Shanask Skills | Disciplined control over breath, weight, and footfall, allowing a trained operative to glide across nearly any terrain without a telltale sound. |
 | **Stonecraft** | 💪 | General | Dwarven Skills, Calemora Skills, Geomancer Skills, Giant Skills |  |
 | **Streetwise** | 👁️ | General | Magnetism, Urban Survival, Urban Survival🎓 |  |
 | **Structural Weakness** | 👁️ | General | Engineering & Siegecraft, Siegecraft, Blackaxe Clan Skills, Geomancer Skills, Giant Skills, Destron Skills |  |
 | **Survival** | 🫀 | Physical | Spec Survivalist, Survival, Human Skills |  |
-| **Survival (mso)** | 🫀 | Physical | Survivalist, Kryll Skills, Mutak Skills | Survival allows characters to live in extremely hostile environments (assuming normal atmospheric pressure and breathable air are present). Survivalists know what plants and animals are edible, how to find or build shelter, and how to obtain drinkable water. Finding water in a desert is Dif 20-30. |
+| **Survival (mso)** | 🫀 | Physical | Survivalist, Kryll Skills, Mutak Skills | Hard-won wilderness resourcefulness for enduring extreme climates where breathable air exists—identifying edible flora and fauna, fashioning shelter, and locating scarce potable water even in parched deserts. |
 | **Swimming** | 🏃 | Physical | Athletics, Sailing, Spec Survivalist |  |
-| **Swimming (mso)** | 🏃 | Physical | Athletic & Physical, Survivalist | Without this skill, characters must pass an 🏃^10 check to dog-paddle at 👣 1 or risk drowning. Possessing this skill allows unhindered swimming in calm waters; navigating turbulent waters (rapids, rip tides, stormy seas) requires an 🏃^Dif check. Swimming movement rate equals half the character's 🏃 die. |
+| **Swimming (mso)** | 🏃 | Physical | Athletic & Physical, Survivalist | Conditioned aquatic technique for moving effortlessly through calm waters and holding course against violent rapids, riptides, and storm-tossed seas. |
 | **Tactics** | 👁️ | Martial | Assassin, Assassination, Assassination🎓, Martial Prowess, Ship Office Tactical, Human Skills |  |
-| **Talk to Air** | 👁️ | Arcane | Druidic, Elemental Discipline | asdfasdfasdf |
+| **Talk to Air** | 👁️ | Arcane | Druidic, Elemental Discipline | An arcane attunement to shifting currents and whispered drafts, allowing the practitioner to commune with ambient winds and read subtle omens carried on the breeze. |
 | **Talk To Animal** | ✨ | General | Druidic, Husbandry |  |
 | **Talk To Plants** | ✨ | General | Druidic, Verdant Sentinel Skills |  |
 | **Taunt** | 👁️ | General | Intimidation & Presence, Goblin Scrapper Skills, Warrior Skills, Bulwark Discipline, Punk Skills, Misdirection Skills, Pixie Skills |  |
 | **Tech (mso)** | 👁️ | Tech | Anthropos Skills, Occult-Tech Discipline |  |
 | **Telepathy** | ✨ | General | Mental Discipline, Psionics Skills |  |
 | **Theft** | 🏃 | Covert | Spec Spy, Spec Thief, Misdirection Skills |  |
-| **Theft (mso)** | 🏃 | Covert | Spy, Thief & Covert Operations | Theft is a general skill involving taking objects without being detected. This includes pickpocketing, palming items, and shoplifting. Theft is rolled directly vs the onlooker’s Awa, adjusted by the size of the item and proximity. |
+| **Theft (mso)** | 🏃 | Covert | Spy, Thief & Covert Operations | Sleight-of-hand and quiet misdirection used to lift, palm, or pocket objects undetected right under an onlooker's nose, whether lifting small trinkets or slipping larger items out of sight. |
 | **Tight Grip** | 💪 | Tech | Ship Office Engineering, Magnetic Discipline |  |
 | **Tight Grip (mso)** | 💪 | Tech | Engineer, Mechanic, Destron Skills |  |
 | **Tracking** | 🏃 | Physical | Elven Skills, Scout, Spec Survivalist, Bloodfang Berserker Skills, Verdant Sentinel Skills |  |
-| **Tracking (mso)** | 🏃 | Physical | Survivalist, Kryll Skills, Mutak Skills | Tracking allows a character to follow another individual or an animal by observing tracks, disturbances in vegetation, or odors. Tracking can be done in any environment, but hard surfaces (rock, concrete) increase difficulty dramatically (Dif 20-30). Difficulty typically doubles for each hour elapsed. |
+| **Tracking (mso)** | 🏃 | Physical | Survivalist, Kryll Skills, Mutak Skills | The craft of following quarry—humanoid or beast—across any terrain by reading footprints, broken foliage, and lingering scents, even when hard stone, concrete, or fading time obscures the trail. |
 | **Tractor/Repulsor Beam** | 💪 | Tech | Ship Office Engineering, Ship Office Tech, Magnetic Discipline |  |
-| **Tractor/Repulsor Beam (mso)** | 💪 | Tech | Engineer, Tech | This skill allows an individual to operate a tractor or repulsor beam on a ship or vehicle. The character’s skill rating is combined(cat) with the beam's rating to determine accuracy and hold strength. |
+| **Tractor/Repulsor Beam (mso)** | 💪 | Tech | Engineer, Tech | Technical mastery over shipboard and vehicle tractor or repulsor emitters, governing both the precision of a lock and the steady force needed to tow, hold, or deflect heavy vessels and debris. |
 | **Transporter** | 👁️ | Tech | Ship Office Engineering, Ship Office Scientist, Ship Office Tech |  |
-| **Transporter (mso)** | 👁️ | Tech | Engineer, Scientist, Tech | This skill gives a character the ability to operate any type of transporter. Under ordinary conditions, no rolls are needed to use a transporter. In combat, at extreme ranges, or under heavy atmospheric interference, a skill check vs a GM-assigned Dif is required. |
+| **Transporter (mso)** | 👁️ | Tech | Engineer, Scientist, Tech | Training in operating matter-beam and spatial transporter consoles, from routine point-to-point locks to emergency transports under combat pressure, extreme range, or heavy atmospheric interference. |
 | **Underground Lore** | 👁️ | General | Dwarven Skills, Geomancer Skills |  |
-| **Vehicle Gunner (mso)** | 👁️ | Martial | Tactical, Bio-Gunner Skills, Marine Skills, DHA Assault Discipline | Vehicle gunners are skilled in firing vehicle-mounted weapons. Firing ship-class guns with this skill is considered a related roll. Accuracy is determined by combining(cat) the skill with the vehicle's weapon rating. |
-| **Vehicle Power (mso)** | 👁️ | Tech | Engineer, Mechanic | Personal sized and street vehicles can be powered on by nearly any character without difficulty. Powering up large combat transports usually requires a Tech roll. Vehicle power allows characters to power up any familiar vehicle without rolling and manage power transfers. |
+| **Vehicle Gunner (mso)** | 👁️ | Martial | Tactical, Bio-Gunner Skills, Marine Skills, DHA Assault Discipline | Training in tracking targets and firing heavy vehicle-mounted weapons—from pintle cannons to armored turret batteries—while compensating for rough motion. |
+| **Vehicle Power (mso)** | 👁️ | Tech | Engineer, Mechanic | Skill in priming heavy combat transports and managing onboard power distribution, cleanly rerouting energy between drive systems, defensive grids, and auxiliary gear. |
 | **Vessel Communications (mso)** | 👁️ | Tech | Vessel Operations |  |
 | **Vessel Engineering (mso)** | 👁️ | Tech | Vessel Operations |  |
 | **Vessel Repair (mso)** | 👁️ | Tech | Vessel Operations |  |
