@@ -51867,7 +51867,7 @@
         "SciFi"
       ],
       "notes": "A living symbiote that filters impurities from its host's body and condenses the caustic residue into soft, translucent egg sacs. Fed by biological waste, its muscular barrel launches volatile biochemical pods with sickening force.",
-      "pic": "",
+      "pic": "https://art.metascapegames.com/v2/weapons/bio-spitter.webp",
       "domain": "BioTech",
       "belongs_to": null,
       "owner": "Designer",
@@ -56991,7 +56991,7 @@
         "SciFi"
       ],
       "notes": "Arcane Wardsuit merges medieval craftsmanship with cutting-edge technology, featuring a latticework of alloyed steel plates reinforced with translucent synthetic alloys that glow with a faint, pulsating cerulean light. The suit’s contours are streamlined, with articulated joints sheathed in adaptive polymers that shift texture and opacity in response to environmental threats. A low hum resonates from embedded arcane circuitry, generating a shimmering barrier of refracted energy that flickers like liquid starlight around the wearer’s form.",
-      "pic": null,
+      "pic": "https://art.metascapegames.com/v2/armor/arcane-wardsuit.webp",
       "domain": "Tech",
       "belongs_to": null,
       "owner": "Designer",
@@ -59133,7 +59133,7 @@
       "owner": "Designer",
       "sets": [],
       "path": [],
-      "pic": "https://art.metascapegames.com/v1/shields/power-shield.webp"
+      "pic": "https://art.metascapegames.com/v2/shields/power-shield.webp"
     },
     {
       "id": 8,
@@ -59597,7 +59597,7 @@
         "SciFi"
       ],
       "notes": "A palm-sized cast bronze handbell with a turned wooden handle and a bright, clear chime. Traders, watchmen, and camp sentries often tie one to packs or perimeter lines to mark movement in the dark.",
-      "pic": null,
+      "pic": "https://art.metascapegames.com/v2/supplies/bell-small.webp",
       "domain": "Tech",
       "path": null,
       "belongs_to": null,
@@ -61726,7 +61726,7 @@
         "SciFi"
       ],
       "notes": "Set with a sunstone cabochon framed in warm gold, this amulet glows softly like the first light of daybreak. When invoked, a wave of restorative radiance washes over nearby companions while searing the unquiet dead in golden fire.",
-      "pic": null,
+      "pic": "https://art.metascapegames.com/v2/supplies/amulet-of-dawns-radiance.webp",
       "domain": "Void Magic",
       "path": "Void Magic Relics",
       "belongs_to": null,
@@ -68608,7 +68608,7 @@
         "SciFi"
       ],
       "notes": "A compact quantum molecular assembler capable of printing simple tools and non-weapon supplies instantly.",
-      "pic": null,
+      "pic": "https://art.metascapegames.com/v2/supplies/omni-fab.webp",
       "domain": "Tech",
       "path": "Tech Hardware",
       "belongs_to": null,
@@ -69799,7 +69799,7 @@
         "SciFi"
       ],
       "notes": "A palm-sized cast bronze handbell with a turned wooden handle and a bright, clear chime. Traders, watchmen, and camp sentries often tie one to packs or perimeter lines to mark movement in the dark.",
-      "pic": null,
+      "pic": "https://art.metascapegames.com/v2/supplies/bell-small.webp",
       "domain": "Tech",
       "path": null,
       "belongs_to": null,
@@ -71928,7 +71928,7 @@
         "SciFi"
       ],
       "notes": "Set with a sunstone cabochon framed in warm gold, this amulet glows softly like the first light of daybreak. When invoked, a wave of restorative radiance washes over nearby companions while searing the unquiet dead in golden fire.",
-      "pic": null,
+      "pic": "https://art.metascapegames.com/v2/supplies/amulet-of-dawns-radiance.webp",
       "domain": "Void Magic",
       "path": "Void Magic Relics",
       "belongs_to": null,
@@ -78810,7 +78810,7 @@
         "SciFi"
       ],
       "notes": "A compact quantum molecular assembler capable of printing simple tools and non-weapon supplies instantly.",
-      "pic": null,
+      "pic": "https://art.metascapegames.com/v2/supplies/omni-fab.webp",
       "domain": "Tech",
       "path": "Tech Hardware",
       "belongs_to": null,
@@ -80001,7 +80001,7 @@
         "SciFi"
       ],
       "notes": "A palm-sized cast bronze handbell with a turned wooden handle and a bright, clear chime. Traders, watchmen, and camp sentries often tie one to packs or perimeter lines to mark movement in the dark.",
-      "pic": null,
+      "pic": "https://art.metascapegames.com/v2/supplies/bell-small.webp",
       "domain": "Tech",
       "path": null,
       "belongs_to": null,
@@ -82130,7 +82130,7 @@
         "SciFi"
       ],
       "notes": "Set with a sunstone cabochon framed in warm gold, this amulet glows softly like the first light of daybreak. When invoked, a wave of restorative radiance washes over nearby companions while searing the unquiet dead in golden fire.",
-      "pic": null,
+      "pic": "https://art.metascapegames.com/v2/supplies/amulet-of-dawns-radiance.webp",
       "domain": "Void Magic",
       "path": "Void Magic Relics",
       "belongs_to": null,
@@ -89012,7 +89012,7 @@
         "SciFi"
       ],
       "notes": "A compact quantum molecular assembler capable of printing simple tools and non-weapon supplies instantly.",
-      "pic": null,
+      "pic": "https://art.metascapegames.com/v2/supplies/omni-fab.webp",
       "domain": "Tech",
       "path": "Tech Hardware",
       "belongs_to": null,
@@ -90141,7 +90141,7 @@
       ],
       "weapons": "Cinder Stinger",
       "armor": "Chitinous Exoskeleton",
-      "pic": null
+      "pic": "https://art.metascapegames.com/v2/monsters/cinderwing-lava-wasp.webp"
     },
     {
       "id": 14,
@@ -91183,7 +91183,7 @@
       ],
       "weapons": "Long-Barrel Phase Sniper",
       "armor": "Chameleon Cloak",
-      "pic": null
+      "pic": "https://art.metascapegames.com/v2/monsters/inferno-deadeye.webp"
     },
     {
       "id": 160,
